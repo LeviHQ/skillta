@@ -72,12 +72,6 @@ const BADGES: DirectoryBadge[] = [
     alt: "Featured on Findly.tools",
   },
   {
-    name: "Dofollow.Tools",
-    href: "https://dofollow.tools",
-    imgSrc: "https://dofollow.tools/badge/badge_light.svg",
-    alt: "Featured on Dofollow.Tools",
-  },
-  {
     name: "Startup Fame",
     href: "https://startupfa.me/s/skillta?utm_source=www.skillta.tech",
     imgSrc: "https://startupfa.me/badges/featured-badge.webp",
