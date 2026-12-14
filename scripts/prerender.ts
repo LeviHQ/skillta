@@ -157,6 +157,9 @@ ${["/", "/quiz", "/roadmaps", "/compare", "/blog", "/research", "/faq", "/salary
     <a href="https://fazier.com/launches/www.skillta.tech" target="_blank" rel="noopener noreferrer">
       <img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=light" alt="Featured on Fazier" width="160" height="40" />
     </a>
+    <a href="https://frogdr.com/skillta.tech?utm_source=skillta.tech" target="_blank" rel="noopener noreferrer">
+      <img src="https://frogdr.com/skillta.tech/badge-white.svg?badge=1&round=1" alt="Monitor your Domain Rating with FrogDR" width="250" height="54" />
+    </a>
     <a href="https://codehype.ai/product/skillta?utm_source=codehype_badge" target="_blank" rel="noopener noreferrer">
       <img src="https://codehype.ai/badges/skillta.svg?variant=find-us&v=20" alt="Featured on CodeHype" width="160" height="40" />
     </a>

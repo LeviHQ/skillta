@@ -24,6 +24,12 @@ const BADGES: DirectoryBadge[] = [
     alt: "Featured on Fazier",
   },
   {
+    name: "FrogDR",
+    href: "https://frogdr.com/skillta.tech?utm_source=skillta.tech",
+    imgSrc: "https://frogdr.com/skillta.tech/badge-white.svg?badge=1&round=1",
+    alt: "Monitor your Domain Rating with FrogDR",
+  },
+  {
     name: "ScrollLaunch",
     href: "https://www.scrolllaunch.com/products/skillta?ref=badge",
     imgSrc: "https://www.scrolllaunch.com/api/badge/skillta?variant=featured&theme=light",
