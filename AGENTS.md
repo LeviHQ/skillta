@@ -1,5 +1,7 @@
 # Project architecture rules
 
+- Newly Startup's supplied badge is shared by ticker and footer via NewlyStartupBadge; preserve its artwork and data-ld attribute in prerendered HTML too, for consistent directory verification.
+
 - Public research uses pure, deduplicated authored-catalog calculations shared by React, static HTML, Markdown, FAQ and discovery; label shares describe editorial content, never measured labor markets. Source-version dates change only with verified source edits.
 
 - AI-readable exports use an enumerated public Markdown registry and shared authored content at build time; never fetch user histories or publish personalized outputs. Static hosting serves suffix alternates; request-time negotiation requires a separately supported edge host.

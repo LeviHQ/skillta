@@ -1,3 +1,5 @@
+import { NewlyStartupBadge } from "./NewlyStartupBadge";
+
 interface DirectoryBadge {
   name: string;
   href: string;
@@ -103,6 +105,12 @@ const BADGES: DirectoryBadge[] = [
     width: 220,
     height: 54,
   },
+  {
+    name: "Newly Startup",
+    href: "https://newlystartup.com/",
+    imgSrc: "https://newlystartup.com/wp-content/uploads/2026/11/newly-startup-rocket-mark.svg",
+    alt: "Newly Startup logo",
+  },
 ];
 
 export function FeaturedTicker() {
@@ -130,7 +138,9 @@ export function FeaturedTicker() {
 
         {/* Scrolling track */}
         <div className="animate-ticker flex items-center gap-6 sm:gap-8">
-          {displayBadges.map((badge, idx) => (
+          {displayBadges.map((badge, idx) => badge.name === "Newly Startup" ? (
+            <NewlyStartupBadge key={`${badge.name}-${idx}`} />
+          ) : (
             <a
               key={`${badge.name}-${idx}`}
               href={badge.href}
