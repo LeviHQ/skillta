@@ -442,6 +442,23 @@ export default function Footer() {
                 loading="lazy"
               />
             </a>
+
+            {/* ProgrammerNeeds */}
+            <a
+              href="https://programmerneeds.com/tools/skillta?utm_source=maker-site&utm_medium=badge&utm_campaign=skillta"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              className="inline-flex items-center justify-center transition-opacity hover:opacity-100 opacity-90"
+            >
+              <img
+                src="https://programmerneeds.com/api/badge/skillta?v=10"
+                alt="Find SkillTa on ProgrammerNeeds"
+                width="220"
+                height="54"
+                className="h-10 sm:h-11 w-auto object-contain"
+                loading="lazy"
+              />
+            </a>
           </div>
         </div>
 

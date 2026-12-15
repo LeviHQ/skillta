@@ -190,6 +190,9 @@ ${["/", "/quiz", "/roadmaps", "/compare", "/blog", "/research", "/faq", "/salary
     <a href="https://verifieddr.com/website/skillta-tech" target="_blank" rel="noopener noreferrer">
       <img src="https://verifieddr.com/badge/skillta-tech.svg?metric=truedr" alt="Verified DR - Verified Domain Rating for skillta.tech" width="160" height="40" />
     </a>
+    <a href="https://programmerneeds.com/tools/skillta?utm_source=maker-site&amp;utm_medium=badge&amp;utm_campaign=skillta" target="_blank" rel="nofollow noopener noreferrer">
+      <img src="https://programmerneeds.com/api/badge/skillta?v=10" alt="Find SkillTa on ProgrammerNeeds" width="220" height="54" />
+    </a>
   </p>
 </section>`;
 

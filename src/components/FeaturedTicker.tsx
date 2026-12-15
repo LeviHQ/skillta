@@ -95,6 +95,14 @@ const BADGES: DirectoryBadge[] = [
     imgSrc: "https://verifieddr.com/badge/skillta-tech.svg?metric=truedr",
     alt: "Verified DR - Verified Domain Rating for skillta.tech",
   },
+  {
+    name: "ProgrammerNeeds",
+    href: "https://programmerneeds.com/tools/skillta?utm_source=maker-site&utm_medium=badge&utm_campaign=skillta",
+    imgSrc: "https://programmerneeds.com/api/badge/skillta?v=10",
+    alt: "Find SkillTa on ProgrammerNeeds",
+    width: 220,
+    height: 54,
+  },
 ];
 
 export function FeaturedTicker() {
