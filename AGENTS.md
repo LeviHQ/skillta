@@ -1,6 +1,6 @@
 # Project architecture rules
 
-- Newly Startup's supplied badge is shared by ticker and footer via NewlyStartupBadge; preserve its artwork and data-ld attribute in prerendered HTML too, for consistent directory verification.
+- Newly Startup's supplied badge is shared by ticker and footer via NewlyStartupBadge; scale its artwork proportionally to neighboring responsive badge heights and preserve its data-ld attribute in prerendered HTML too, for consistent directory verification.
 
 - Public research uses pure, deduplicated authored-catalog calculations shared by React, static HTML, Markdown, FAQ and discovery; label shares describe editorial content, never measured labor markets. Source-version dates change only with verified source edits.
 
