@@ -20,15 +20,16 @@ export type Database = {
           created_at: string
           firebase_uid: string
           id: string
-          payload: Json
+          payload: NonNullable<Json>
           source_id: string | null
         }
+        ComputedFields: never
         Insert: {
           badge_type: string
           created_at?: string
           firebase_uid: string
           id?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           source_id?: string | null
         }
         Update: {
@@ -36,7 +37,7 @@ export type Database = {
           created_at?: string
           firebase_uid?: string
           id?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           source_id?: string | null
         }
         Relationships: []
@@ -50,6 +51,7 @@ export type Database = {
           id: string
           photo_url: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           display_name?: string | null
@@ -70,17 +72,18 @@ export type Database = {
       }
       quiz_results: {
         Row: {
-          all_results: Json
-          answers: Json
+          all_results: NonNullable<Json>
+          answers: NonNullable<Json>
           created_at: string
           firebase_uid: string
           id: string
           top_career: string
           top_match_percentage: number
         }
+        ComputedFields: never
         Insert: {
-          all_results?: Json
-          answers?: Json
+          all_results?: NonNullable<Json>
+          answers?: NonNullable<Json>
           created_at?: string
           firebase_uid: string
           id?: string
@@ -88,8 +91,8 @@ export type Database = {
           top_match_percentage: number
         }
         Update: {
-          all_results?: Json
-          answers?: Json
+          all_results?: NonNullable<Json>
+          answers?: NonNullable<Json>
           created_at?: string
           firebase_uid?: string
           id?: string
@@ -104,6 +107,7 @@ export type Database = {
           id: string
           identifier: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -132,6 +136,7 @@ export type Database = {
           title: string
           version_number: number
         }
+        ComputedFields: never
         Insert: {
           ats_score: number
           created_at?: string
@@ -170,6 +175,7 @@ export type Database = {
           id: string
           identifier: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -192,6 +198,7 @@ export type Database = {
           name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           activated_at?: string
           created_at?: string
