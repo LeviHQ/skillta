@@ -142,8 +142,8 @@
 
 @layer utilities {
   .footer-brand-wordmark {
-    margin: 0;
-    padding-block: 0.08em;
+    margin: 0 0 -0.095em;
+    padding-top: 0.08em;
     font-size: clamp(0rem, 28vw, 21rem);
     font-weight: 700;
     line-height: 0.9;
