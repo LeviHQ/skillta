@@ -693,6 +693,11 @@ export default function Footer() {
           </div>
         </div>
       </div>
+
+      {/* Oversized brand signature, kept below every footer link. */}
+      <div className="container mx-auto px-6 pb-6 sm:pb-8" data-testid="footer-brand-signature">
+        <p className="footer-brand-wordmark">SkillTa</p>
+      </div>
     </footer>
   );
 }

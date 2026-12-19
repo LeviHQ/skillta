@@ -141,6 +141,27 @@
 }
 
 @layer utilities {
+  .footer-brand-wordmark {
+    margin: 0;
+    padding-block: 0.08em;
+    font-size: clamp(0rem, 28vw, 21rem);
+    font-weight: 700;
+    line-height: 0.9;
+    letter-spacing: -0.075em;
+    text-align: center;
+    white-space: nowrap;
+    color: hsl(var(--foreground) / 0.4);
+    background: linear-gradient(
+      180deg,
+      hsl(var(--foreground) / 0.48) 0%,
+      hsl(var(--foreground) / 0.32) 55%,
+      hsl(var(--foreground) / 0.18) 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
   .text-gradient {
     background: var(--gradient-primary);
     -webkit-background-clip: text;
