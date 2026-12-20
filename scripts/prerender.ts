@@ -203,6 +203,9 @@ ${["/", "/quiz", "/roadmaps", "/compare", "/blog", "/research", "/faq", "/salary
     <a href="https://smollaunch.com" target="_blank" rel="noopener noreferrer">
       <img src="https://smollaunch.com/badges/featured.svg" alt="SkillTa — Featured on Smol Launch" loading="lazy" width="250" height="60" />
     </a>
+    <a href="https://toolfame.com/" target="_blank" rel="noopener noreferrer">
+      <img src="https://toolfame.com/badge-light.svg" alt="Featured on toolfame.com" width="160" height="54" style="height:54px;width:auto;" />
+    </a>
   </p>
 </section>`;
 

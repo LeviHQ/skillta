@@ -510,6 +510,22 @@ export default function Footer() {
                 loading="lazy"
               />
             </a>
+            {/* ToolFame */}
+            <a
+              href="https://toolfame.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center transition-opacity hover:opacity-100 opacity-90"
+            >
+              <img
+                src="https://toolfame.com/badge-light.svg"
+                alt="Featured on toolfame.com"
+                width="160"
+                height="54"
+                className="h-10 sm:h-11 w-auto object-contain"
+                loading="lazy"
+              />
+            </a>
           </div>
         </div>
 

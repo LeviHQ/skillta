@@ -137,6 +137,14 @@ const BADGES: DirectoryBadge[] = [
     width: 250,
     height: 60,
   },
+  {
+    name: "ToolFame",
+    href: "https://toolfame.com/",
+    imgSrc: "https://toolfame.com/badge-light.svg",
+    alt: "Featured on toolfame.com",
+    width: 160,
+    height: 54,
+  },
 ];
 
 export function FeaturedTicker() {
