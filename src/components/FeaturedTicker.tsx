@@ -145,6 +145,14 @@ const BADGES: DirectoryBadge[] = [
     width: 160,
     height: 54,
   },
+  {
+    name: "Nick Launches",
+    href: "https://nicklaunches.com/products/skillta/",
+    imgSrc: "https://nicklaunches.com/badges/featured.png",
+    alt: "SkillTa on Nick Launches",
+    width: 244,
+    height: 56,
+  },
 ];
 
 export function FeaturedTicker() {

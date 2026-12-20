@@ -526,6 +526,22 @@ export default function Footer() {
                 loading="lazy"
               />
             </a>
+            {/* Nick Launches */}
+            <a
+              href="https://nicklaunches.com/products/skillta/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center transition-opacity hover:opacity-100 opacity-90"
+            >
+              <img
+                src="https://nicklaunches.com/badges/featured.png"
+                alt="SkillTa on Nick Launches"
+                width="244"
+                height="56"
+                className="h-10 sm:h-11 w-auto object-contain"
+                loading="lazy"
+              />
+            </a>
           </div>
         </div>
 

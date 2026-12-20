@@ -206,6 +206,9 @@ ${["/", "/quiz", "/roadmaps", "/compare", "/blog", "/research", "/faq", "/salary
     <a href="https://toolfame.com/" target="_blank" rel="noopener noreferrer">
       <img src="https://toolfame.com/badge-light.svg" alt="Featured on toolfame.com" width="160" height="54" style="height:54px;width:auto;" />
     </a>
+    <a href="https://nicklaunches.com/products/skillta/" target="_blank" rel="noopener noreferrer">
+      <img src="https://nicklaunches.com/badges/featured.png" alt="SkillTa on Nick Launches" width="244" height="56" loading="lazy" />
+    </a>
   </p>
 </section>`;
 
