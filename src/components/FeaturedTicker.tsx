@@ -121,6 +121,14 @@ const BADGES: DirectoryBadge[] = [
     height: 56,
     launchAfBadge: true,
   },
+  {
+    name: "neeed.directory",
+    href: "https://neeed.directory",
+    imgSrc: "https://neeed.directory/badges/neeed-badge-light.svg",
+    alt: "Featured on neeed.directory",
+    width: 139,
+    height: 44,
+  },
 ];
 
 export function FeaturedTicker() {

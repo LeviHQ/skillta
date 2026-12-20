@@ -478,6 +478,22 @@ export default function Footer() {
                 loading="lazy"
               />
             </a>
+            {/* neeed.directory */}
+            <a
+              href="https://neeed.directory"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center transition-opacity hover:opacity-100 opacity-90"
+            >
+              <img
+                src="https://neeed.directory/badges/neeed-badge-light.svg"
+                alt="Featured on neeed.directory"
+                width="139"
+                height="44"
+                className="h-10 sm:h-11 w-auto object-contain"
+                loading="lazy"
+              />
+            </a>
           </div>
         </div>
 

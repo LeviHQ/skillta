@@ -197,6 +197,9 @@ ${["/", "/quiz", "/roadmaps", "/compare", "/blog", "/research", "/faq", "/salary
     <a href="https://launchaf.com/" target="_blank" rel="noopener noreferrer" data-launchaf-badge="true">
       <img src="https://launchaf.com/api/badge/light?v=launchaf-blue-2026-2" alt="Featured on LaunchAF" width="200" height="56" />
     </a>
+    <a href="https://neeed.directory" target="_blank" rel="noopener noreferrer">
+      <img src="https://neeed.directory/badges/neeed-badge-light.svg" alt="Featured on neeed.directory" width="139" height="44" />
+    </a>
   </p>
 </section>`;
 
