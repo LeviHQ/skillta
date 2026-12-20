@@ -153,6 +153,14 @@ const BADGES: DirectoryBadge[] = [
     width: 244,
     height: 56,
   },
+  {
+    name: "LaunchKiwi",
+    href: "https://launchkiwi.com/p/skillta",
+    imgSrc: "https://launchkiwi.com/badge-light.svg",
+    alt: "Featured on LaunchKiwi",
+    width: 198,
+    height: 62,
+  }
 ];
 
 export function FeaturedTicker() {

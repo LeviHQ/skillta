@@ -209,6 +209,9 @@ ${["/", "/quiz", "/roadmaps", "/compare", "/blog", "/research", "/faq", "/salary
     <a href="https://nicklaunches.com/products/skillta/" target="_blank" rel="noopener noreferrer">
       <img src="https://nicklaunches.com/badges/featured.png" alt="SkillTa on Nick Launches" width="244" height="56" loading="lazy" />
     </a>
+  <a href="https://launchkiwi.com/p/skillta" target="_blank" rel="noopener noreferrer">
+      <img src="https://launchkiwi.com/badge-light.svg" alt="Featured on LaunchKiwi" width="198" height="62" loading="lazy" />
+    </a>
   </p>
 </section>`;
 
