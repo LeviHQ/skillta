@@ -558,6 +558,22 @@ export default function Footer() {
                 loading="lazy"
               />
             </a>
+            {/* ProductWatch */}
+            <a
+              href="https://productwatch.io/products/skillta?utm_source=badge"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center transition-opacity hover:opacity-100 opacity-90"
+            >
+              <img
+                src="https://productwatch.io/backend/api/v1/badge/featured?productId=0c00f85e-0f66-4594-a087-7b3a8fb60c9d&darkMode=false"
+                alt="SkillTa on ProductWatch"
+                width="260"
+                height="54"
+                className="h-10 sm:h-11 w-auto object-contain"
+                loading="lazy"
+              />
+            </a>
           </div>
         </div>
 

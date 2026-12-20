@@ -212,6 +212,9 @@ ${["/", "/quiz", "/roadmaps", "/compare", "/blog", "/research", "/faq", "/salary
   <a href="https://launchkiwi.com/p/skillta" target="_blank" rel="noopener noreferrer">
       <img src="https://launchkiwi.com/badge-light.svg" alt="Featured on LaunchKiwi" width="198" height="62" loading="lazy" />
     </a>
+    <a href="https://productwatch.io/products/skillta?utm_source=badge" target="_blank" rel="noopener noreferrer">
+      <img src="https://productwatch.io/backend/api/v1/badge/featured?productId=0c00f85e-0f66-4594-a087-7b3a8fb60c9d&amp;darkMode=false" alt="SkillTa on ProductWatch" width="260" height="54" loading="lazy" />
+    </a>
   </p>
 </section>`;
 

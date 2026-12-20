@@ -160,7 +160,15 @@ const BADGES: DirectoryBadge[] = [
     alt: "Featured on LaunchKiwi",
     width: 198,
     height: 62,
-  }
+  },
+  {
+    name: "ProductWatch",
+    href: "https://productwatch.io/products/skillta?utm_source=badge",
+    imgSrc: "https://productwatch.io/backend/api/v1/badge/featured?productId=0c00f85e-0f66-4594-a087-7b3a8fb60c9d&darkMode=false",
+    alt: "SkillTa on ProductWatch",
+    width: 260,
+    height: 54,
+  },
 ];
 
 export function FeaturedTicker() {
