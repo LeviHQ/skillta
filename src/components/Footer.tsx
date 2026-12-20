@@ -461,6 +461,23 @@ export default function Footer() {
               />
             </a>
             <NewlyStartupBadge />
+            {/* LaunchAF */}
+            <a
+              href="https://launchaf.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-launchaf-badge="true"
+              className="inline-flex items-center justify-center transition-opacity hover:opacity-100 opacity-90"
+            >
+              <img
+                src="https://launchaf.com/api/badge/light?v=launchaf-blue-2026-2"
+                alt="Featured on LaunchAF"
+                width="200"
+                height="56"
+                className="h-10 sm:h-11 w-auto object-contain"
+                loading="lazy"
+              />
+            </a>
           </div>
         </div>
 

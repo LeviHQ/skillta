@@ -8,6 +8,7 @@ interface DirectoryBadge {
   title?: string;
   width?: number;
   height?: number;
+  launchAfBadge?: boolean;
   className?: string;
 }
 
@@ -111,6 +112,15 @@ const BADGES: DirectoryBadge[] = [
     imgSrc: "https://newlystartup.com/wp-content/uploads/2026/11/newly-startup-rocket-mark.svg",
     alt: "Newly Startup logo",
   },
+  {
+    name: "LaunchAF",
+    href: "https://launchaf.com/",
+    imgSrc: "https://launchaf.com/api/badge/light?v=launchaf-blue-2026-2",
+    alt: "Featured on LaunchAF",
+    width: 200,
+    height: 56,
+    launchAfBadge: true,
+  },
 ];
 
 export function FeaturedTicker() {
@@ -146,6 +156,7 @@ export function FeaturedTicker() {
               href={badge.href}
               target="_blank"
               rel="noopener noreferrer"
+              data-launchaf-badge={badge.launchAfBadge ? "true" : undefined}
               title={badge.title}
               className="inline-flex shrink-0 items-center justify-center transition-all duration-200 hover:scale-105 hover:opacity-100 opacity-90"
             >
