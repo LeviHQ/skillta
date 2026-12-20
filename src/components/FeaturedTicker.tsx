@@ -129,6 +129,14 @@ const BADGES: DirectoryBadge[] = [
     width: 139,
     height: 44,
   },
+  {
+    name: "Smol Launch",
+    href: "https://smollaunch.com",
+    imgSrc: "https://smollaunch.com/badges/featured.svg",
+    alt: "SkillTa — Featured on Smol Launch",
+    width: 250,
+    height: 60,
+  },
 ];
 
 export function FeaturedTicker() {

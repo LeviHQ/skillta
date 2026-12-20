@@ -200,6 +200,9 @@ ${["/", "/quiz", "/roadmaps", "/compare", "/blog", "/research", "/faq", "/salary
     <a href="https://neeed.directory" target="_blank" rel="noopener noreferrer">
       <img src="https://neeed.directory/badges/neeed-badge-light.svg" alt="Featured on neeed.directory" width="139" height="44" />
     </a>
+    <a href="https://smollaunch.com" target="_blank" rel="noopener noreferrer">
+      <img src="https://smollaunch.com/badges/featured.svg" alt="SkillTa — Featured on Smol Launch" loading="lazy" width="250" height="60" />
+    </a>
   </p>
 </section>`;
 

@@ -494,6 +494,22 @@ export default function Footer() {
                 loading="lazy"
               />
             </a>
+            {/* Smol Launch */}
+            <a
+              href="https://smollaunch.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center transition-opacity hover:opacity-100 opacity-90"
+            >
+              <img
+                src="https://smollaunch.com/badges/featured.svg"
+                alt="SkillTa — Featured on Smol Launch"
+                width="250"
+                height="60"
+                className="h-10 sm:h-11 w-auto object-contain"
+                loading="lazy"
+              />
+            </a>
           </div>
         </div>
 
