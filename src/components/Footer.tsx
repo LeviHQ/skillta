@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { Mail, Heart, ArrowUpRight, ShieldCheck, Lock, CreditCard } from "lucide-react";
 import logo from "@/assets/logo.png";
 import { NewlyStartupBadge } from "./NewlyStartupBadge";
+import { LaunchLlamaBadge } from "./LaunchLlamaBadge";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -574,6 +575,7 @@ export default function Footer() {
                 loading="lazy"
               />
             </a>
+            <LaunchLlamaBadge />
           </div>
         </div>
 

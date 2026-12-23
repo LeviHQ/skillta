@@ -1,4 +1,5 @@
 import { NewlyStartupBadge } from "./NewlyStartupBadge";
+import { LaunchLlamaBadge } from "./LaunchLlamaBadge";
 
 interface DirectoryBadge {
   name: string;
@@ -169,6 +170,14 @@ const BADGES: DirectoryBadge[] = [
     width: 260,
     height: 54,
   },
+  {
+    name: "Launch Llama Tools",
+    href: "https://tools.launchllama.co/products/skillta",
+    imgSrc: "https://tools.launchllama.co/featured-badge.png?v=2",
+    alt: "Launch Llama Tools",
+    width: 200,
+    height: 57,
+  },
 ];
 
 export function FeaturedTicker() {
@@ -198,6 +207,8 @@ export function FeaturedTicker() {
         <div className="animate-ticker flex items-center gap-6 sm:gap-8">
           {displayBadges.map((badge, idx) => badge.name === "Newly Startup" ? (
             <NewlyStartupBadge key={`${badge.name}-${idx}`} />
+          ) : badge.name === "Launch Llama Tools" ? (
+            <LaunchLlamaBadge key={`${badge.name}-${idx}`} />
           ) : (
             <a
               key={`${badge.name}-${idx}`}
