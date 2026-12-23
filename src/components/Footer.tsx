@@ -592,6 +592,22 @@ export default function Footer() {
                 loading="lazy"
               />
             </a>
+            {/* BuiltByIndies */}
+            <a
+              href="https://builtbyindies.com/products/skillta?utm_source=badge&utm_medium=embed&utm_campaign=live"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center transition-opacity hover:opacity-100 opacity-90"
+            >
+              <img
+                src="https://builtbyindies.com/badge/8656e4e7-210b-4719-a885-d139f5572ce8.svg?count=0"
+                alt="BuiltByIndies"
+                width="201"
+                height="60"
+                className="h-10 sm:h-11 w-auto object-contain"
+                loading="lazy"
+              />
+            </a>
           </div>
         </div>
 

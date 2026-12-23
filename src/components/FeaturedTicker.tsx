@@ -186,6 +186,14 @@ const BADGES: DirectoryBadge[] = [
     width: 172,
     height: 40,
   },
+  {
+    name: "BuiltByIndies",
+    href: "https://builtbyindies.com/products/skillta?utm_source=badge&utm_medium=embed&utm_campaign=live",
+    imgSrc: "https://builtbyindies.com/badge/8656e4e7-210b-4719-a885-d139f5572ce8.svg?count=0",
+    alt: "BuiltByIndies",
+    width: 201,
+    height: 60,
+  },
 ];
 
 export function FeaturedTicker() {

@@ -219,6 +219,9 @@ ${["/", "/quiz", "/roadmaps", "/compare", "/blog", "/research", "/faq", "/salary
     <a href="https://whatisnew.today/p/skillta?ref=badge" target="_blank" rel="noopener noreferrer">
       <img src="https://whatisnew.today/badge/skillta.svg?theme=light" alt="SkillTa on What’s New Today" width="172" height="40" loading="lazy" />
     </a>
+    <a href="https://builtbyindies.com/products/skillta?utm_source=badge&amp;utm_medium=embed&amp;utm_campaign=live" target="_blank" rel="noopener noreferrer">
+      <img src="https://builtbyindies.com/badge/8656e4e7-210b-4719-a885-d139f5572ce8.svg?count=0" alt="BuiltByIndies" width="201" height="60" loading="lazy" />
+    </a>
   </p>
 </section>`;
 
