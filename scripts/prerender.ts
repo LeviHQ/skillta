@@ -216,6 +216,9 @@ ${["/", "/quiz", "/roadmaps", "/compare", "/blog", "/research", "/faq", "/salary
       <img src="https://productwatch.io/backend/api/v1/badge/featured?productId=0c00f85e-0f66-4594-a087-7b3a8fb60c9d&amp;darkMode=false" alt="SkillTa on ProductWatch" width="260" height="54" loading="lazy" />
     </a>
     <span style="display:inline-block;position:relative;width:154.39px;height:44px;max-width:100%;vertical-align:middle;"><span style="position:absolute;left:0;top:0;transform-origin:top left;transform:scale(0.7719298);display:inline-block;width:200px;height:57px;text-align:center;font-family:system-ui,sans-serif;line-height:1;"><a href="https://tools.launchllama.co/products/skillta" target="_blank" rel="noopener noreferrer" style="display:block;line-height:0;"><img src="https://tools.launchllama.co/featured-badge.png?v=2" alt="Launch Llama Tools" width="200" height="52" loading="lazy" style="display:block;border:0;" /></a><a href="https://launchmcp.co/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer" style="display:block;margin-top:-2px;padding-top:0;font-size:7px;font-weight:600;color:#888;text-decoration:none;line-height:1;letter-spacing:0.02em;">Launch MCP</a></span></span>
+    <a href="https://whatisnew.today/p/skillta?ref=badge" target="_blank" rel="noopener noreferrer">
+      <img src="https://whatisnew.today/badge/skillta.svg?theme=light" alt="SkillTa on What’s New Today" width="172" height="40" loading="lazy" />
+    </a>
   </p>
 </section>`;
 

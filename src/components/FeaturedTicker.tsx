@@ -178,6 +178,14 @@ const BADGES: DirectoryBadge[] = [
     width: 200,
     height: 57,
   },
+  {
+    name: "What’s New Today",
+    href: "https://whatisnew.today/p/skillta?ref=badge",
+    imgSrc: "https://whatisnew.today/badge/skillta.svg?theme=light",
+    alt: "SkillTa on What’s New Today",
+    width: 172,
+    height: 40,
+  },
 ];
 
 export function FeaturedTicker() {
