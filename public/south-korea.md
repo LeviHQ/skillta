@@ -24,6 +24,26 @@ Global leader in semiconductors, gaming and consumer tech.
 | --- | --- | --- |
 | KRW | UTC+9 | Korean / English |
 
+## Salaries (KRW)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | ₩45,000 | ₩72,000 | ₩108,000 | Very High |
+| Frontend Developer | ₩39,000 | ₩63,000 | ₩96,000 | Very High |
+| Backend Developer | ₩42,000 | ₩69,000 | ₩105,000 | Very High |
+| Full Stack Developer | ₩42,000 | ₩69,000 | ₩102,000 | Very High |
+| QA Automation Engineer | ₩36,000 | ₩57,000 | ₩87,000 | High |
+| Cybersecurity Engineer | ₩48,000 | ₩78,000 | ₩117,000 | Very High |
+| Cloud Engineer | ₩51,000 | ₩81,000 | ₩120,000 | Very High |
+| AI Engineer | ₩57,000 | ₩93,000 | ₩144,000 | Very High |
+| Machine Learning Engineer | ₩54,000 | ₩90,000 | ₩138,000 | Very High |
+| DevOps Engineer | ₩51,000 | ₩78,000 | ₩117,000 | Very High |
+| Data Analyst | ₩33,000 | ₩54,000 | ₩78,000 | High |
+| Data Scientist | ₩48,000 | ₩78,000 | ₩117,000 | Very High |
+| Mobile Developer | ₩42,000 | ₩66,000 | ₩99,000 | High |
+| UI / UX Designer | ₩36,000 | ₩60,000 | ₩90,000 | High |
+| Product Manager | ₩51,000 | ₩84,000 | ₩126,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/south-korea/top-tech-jobs)

@@ -24,6 +24,26 @@ Fast-growing freelance and product engineering base.
 | --- | --- | --- |
 | PKR | UTC+5 | English / Urdu |
 
+## Salaries (PKR)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | ₨8,000 | ₨12,000 | ₨18,000 | Very High |
+| Frontend Developer | ₨7,000 | ₨11,000 | ₨16,000 | Very High |
+| Backend Developer | ₨7,000 | ₨12,000 | ₨18,000 | Very High |
+| Full Stack Developer | ₨7,000 | ₨12,000 | ₨17,000 | Very High |
+| QA Automation Engineer | ₨6,000 | ₨10,000 | ₨15,000 | High |
+| Cybersecurity Engineer | ₨8,000 | ₨13,000 | ₨20,000 | Very High |
+| Cloud Engineer | ₨9,000 | ₨14,000 | ₨20,000 | Very High |
+| AI Engineer | ₨10,000 | ₨16,000 | ₨24,000 | Very High |
+| Machine Learning Engineer | ₨9,000 | ₨15,000 | ₨23,000 | Very High |
+| DevOps Engineer | ₨9,000 | ₨13,000 | ₨20,000 | Very High |
+| Data Analyst | ₨6,000 | ₨9,000 | ₨13,000 | High |
+| Data Scientist | ₨8,000 | ₨13,000 | ₨20,000 | Very High |
+| Mobile Developer | ₨7,000 | ₨11,000 | ₨17,000 | High |
+| UI / UX Designer | ₨6,000 | ₨10,000 | ₨15,000 | High |
+| Product Manager | ₨9,000 | ₨14,000 | ₨21,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/pakistan/top-tech-jobs)

@@ -24,6 +24,26 @@ Eastern Europe's biggest talent pool and outsourcing/product hub.
 | --- | --- | --- |
 | PLN | UTC+1 | Polish / English |
 
+## Salaries (PLN)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | zł29,000 | zł46,000 | zł68,000 | Very High |
+| Frontend Developer | zł25,000 | zł40,000 | zł61,000 | Very High |
+| Backend Developer | zł27,000 | zł44,000 | zł67,000 | Very High |
+| Full Stack Developer | zł27,000 | zł44,000 | zł65,000 | Very High |
+| QA Automation Engineer | zł23,000 | zł36,000 | zł55,000 | High |
+| Cybersecurity Engineer | zł30,000 | zł49,000 | zł74,000 | Very High |
+| Cloud Engineer | zł32,000 | zł51,000 | zł76,000 | Very High |
+| AI Engineer | zł36,000 | zł59,000 | zł91,000 | Very High |
+| Machine Learning Engineer | zł34,000 | zł57,000 | zł87,000 | Very High |
+| DevOps Engineer | zł32,000 | zł49,000 | zł74,000 | Very High |
+| Data Analyst | zł21,000 | zł34,000 | zł49,000 | High |
+| Data Scientist | zł30,000 | zł49,000 | zł74,000 | Very High |
+| Mobile Developer | zł27,000 | zł42,000 | zł63,000 | High |
+| UI / UX Designer | zł23,000 | zł38,000 | zł57,000 | High |
+| Product Manager | zł32,000 | zł53,000 | zł80,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/poland/top-tech-jobs)

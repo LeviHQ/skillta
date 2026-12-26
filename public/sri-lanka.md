@@ -21,6 +21,26 @@ Strong English-speaking engineering base with SaaS exports.
 | --- | --- | --- |
 | LKR | UTC+5:30 | English / Sinhala |
 
+## Salaries (LKR)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | Rs9,000 | Rs14,000 | Rs22,000 | Very High |
+| Frontend Developer | Rs8,000 | Rs13,000 | Rs19,000 | Very High |
+| Backend Developer | Rs8,000 | Rs14,000 | Rs21,000 | Very High |
+| Full Stack Developer | Rs8,000 | Rs14,000 | Rs20,000 | Very High |
+| QA Automation Engineer | Rs7,000 | Rs11,000 | Rs17,000 | High |
+| Cybersecurity Engineer | Rs10,000 | Rs16,000 | Rs23,000 | Very High |
+| Cloud Engineer | Rs10,000 | Rs16,000 | Rs24,000 | Very High |
+| AI Engineer | Rs11,000 | Rs19,000 | Rs29,000 | Very High |
+| Machine Learning Engineer | Rs11,000 | Rs18,000 | Rs28,000 | Very High |
+| DevOps Engineer | Rs10,000 | Rs16,000 | Rs23,000 | Very High |
+| Data Analyst | Rs7,000 | Rs11,000 | Rs16,000 | High |
+| Data Scientist | Rs10,000 | Rs16,000 | Rs23,000 | Very High |
+| Mobile Developer | Rs8,000 | Rs13,000 | Rs20,000 | High |
+| UI / UX Designer | Rs7,000 | Rs12,000 | Rs18,000 | High |
+| Product Manager | Rs10,000 | Rs17,000 | Rs25,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/sri-lanka/top-tech-jobs)

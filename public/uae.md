@@ -22,6 +22,26 @@ Tax-free salaries and rapid Web3, AI and government tech investment.
 | --- | --- | --- |
 | AED | UTC+4 | Arabic / English |
 
+## Salaries (AED)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | AED59,000 | AED94,000 | AED140,000 | Very High |
+| Frontend Developer | AED51,000 | AED82,000 | AED125,000 | Very High |
+| Backend Developer | AED55,000 | AED90,000 | AED137,000 | Very High |
+| Full Stack Developer | AED55,000 | AED90,000 | AED133,000 | Very High |
+| QA Automation Engineer | AED47,000 | AED74,000 | AED113,000 | High |
+| Cybersecurity Engineer | AED62,000 | AED101,000 | AED152,000 | Very High |
+| Cloud Engineer | AED66,000 | AED105,000 | AED156,000 | Very High |
+| AI Engineer | AED74,000 | AED121,000 | AED187,000 | Very High |
+| Machine Learning Engineer | AED70,000 | AED117,000 | AED179,000 | Very High |
+| DevOps Engineer | AED66,000 | AED101,000 | AED152,000 | Very High |
+| Data Analyst | AED43,000 | AED70,000 | AED101,000 | High |
+| Data Scientist | AED62,000 | AED101,000 | AED152,000 | Very High |
+| Mobile Developer | AED55,000 | AED86,000 | AED129,000 | High |
+| UI / UX Designer | AED47,000 | AED78,000 | AED117,000 | High |
+| Product Manager | AED66,000 | AED109,000 | AED164,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/uae/top-tech-jobs)

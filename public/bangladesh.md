@@ -22,6 +22,26 @@ Rising outsourcing and mobile-first tech ecosystem.
 | --- | --- | --- |
 | BDT | UTC+6 | Bangla / English |
 
+## Salaries (BDT)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | ৳7,000 | ৳11,000 | ৳16,000 | Very High |
+| Frontend Developer | ৳6,000 | ৳9,000 | ৳14,000 | Very High |
+| Backend Developer | ৳6,000 | ৳10,000 | ৳16,000 | Very High |
+| Full Stack Developer | ৳6,000 | ৳10,000 | ৳15,000 | Very High |
+| QA Automation Engineer | ৳5,000 | ৳9,000 | ৳13,000 | High |
+| Cybersecurity Engineer | ৳7,000 | ৳12,000 | ৳18,000 | Very High |
+| Cloud Engineer | ৳8,000 | ৳12,000 | ৳18,000 | Very High |
+| AI Engineer | ৳9,000 | ৳14,000 | ৳22,000 | Very High |
+| Machine Learning Engineer | ৳8,000 | ৳14,000 | ৳21,000 | Very High |
+| DevOps Engineer | ৳8,000 | ৳12,000 | ৳18,000 | Very High |
+| Data Analyst | ৳5,000 | ৳8,000 | ৳12,000 | High |
+| Data Scientist | ৳7,000 | ৳12,000 | ৳18,000 | Very High |
+| Mobile Developer | ৳6,000 | ৳10,000 | ৳15,000 | High |
+| UI / UX Designer | ৳5,000 | ৳9,000 | ৳14,000 | High |
+| Product Manager | ৳8,000 | ৳13,000 | ৳19,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/bangladesh/top-tech-jobs)

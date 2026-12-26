@@ -24,6 +24,26 @@ Strong domestic tech giants and Olympiad-grade engineering talent.
 | --- | --- | --- |
 | RUB | UTC+3 | Russian / English |
 
+## Salaries (RUB)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | ₽23,000 | ₽36,000 | ₽54,000 | Very High |
+| Frontend Developer | ₽20,000 | ₽32,000 | ₽48,000 | Very High |
+| Backend Developer | ₽21,000 | ₽35,000 | ₽53,000 | Very High |
+| Full Stack Developer | ₽21,000 | ₽35,000 | ₽51,000 | Very High |
+| QA Automation Engineer | ₽18,000 | ₽29,000 | ₽44,000 | High |
+| Cybersecurity Engineer | ₽24,000 | ₽39,000 | ₽59,000 | Very High |
+| Cloud Engineer | ₽26,000 | ₽41,000 | ₽60,000 | Very High |
+| AI Engineer | ₽29,000 | ₽47,000 | ₽72,000 | Very High |
+| Machine Learning Engineer | ₽27,000 | ₽45,000 | ₽69,000 | Very High |
+| DevOps Engineer | ₽26,000 | ₽39,000 | ₽59,000 | Very High |
+| Data Analyst | ₽17,000 | ₽27,000 | ₽39,000 | High |
+| Data Scientist | ₽24,000 | ₽39,000 | ₽59,000 | Very High |
+| Mobile Developer | ₽21,000 | ₽33,000 | ₽50,000 | High |
+| UI / UX Designer | ₽18,000 | ₽30,000 | ₽45,000 | High |
+| Product Manager | ₽26,000 | ₽42,000 | ₽63,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/russia/top-tech-jobs)

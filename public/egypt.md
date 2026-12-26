@@ -22,6 +22,26 @@ MENA's largest developer pool with rising fintech and e-commerce.
 | --- | --- | --- |
 | EGP | UTC+2 | Arabic / English |
 
+## Salaries (EGP)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | £E11,000 | £E17,000 | £E25,000 | Very High |
+| Frontend Developer | £E9,000 | £E15,000 | £E22,000 | Very High |
+| Backend Developer | £E10,000 | £E16,000 | £E25,000 | Very High |
+| Full Stack Developer | £E10,000 | £E16,000 | £E24,000 | Very High |
+| QA Automation Engineer | £E8,000 | £E13,000 | £E20,000 | High |
+| Cybersecurity Engineer | £E11,000 | £E18,000 | £E27,000 | Very High |
+| Cloud Engineer | £E12,000 | £E19,000 | £E28,000 | Very High |
+| AI Engineer | £E13,000 | £E22,000 | £E34,000 | Very High |
+| Machine Learning Engineer | £E13,000 | £E21,000 | £E32,000 | Very High |
+| DevOps Engineer | £E12,000 | £E18,000 | £E27,000 | Very High |
+| Data Analyst | £E8,000 | £E13,000 | £E18,000 | High |
+| Data Scientist | £E11,000 | £E18,000 | £E27,000 | Very High |
+| Mobile Developer | £E10,000 | £E15,000 | £E23,000 | High |
+| UI / UX Designer | £E8,000 | £E14,000 | £E21,000 | High |
+| Product Manager | £E12,000 | £E20,000 | £E29,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/egypt/top-tech-jobs)

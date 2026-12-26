@@ -23,6 +23,26 @@ Africa's largest fintech hub — home to Flutterwave and Paystack.
 | --- | --- | --- |
 | NGN | UTC+1 | English |
 
+## Salaries (NGN)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | ₦11,000 | ₦17,000 | ₦25,000 | Very High |
+| Frontend Developer | ₦9,000 | ₦15,000 | ₦22,000 | Very High |
+| Backend Developer | ₦10,000 | ₦16,000 | ₦25,000 | Very High |
+| Full Stack Developer | ₦10,000 | ₦16,000 | ₦24,000 | Very High |
+| QA Automation Engineer | ₦8,000 | ₦13,000 | ₦20,000 | High |
+| Cybersecurity Engineer | ₦11,000 | ₦18,000 | ₦27,000 | Very High |
+| Cloud Engineer | ₦12,000 | ₦19,000 | ₦28,000 | Very High |
+| AI Engineer | ₦13,000 | ₦22,000 | ₦34,000 | Very High |
+| Machine Learning Engineer | ₦13,000 | ₦21,000 | ₦32,000 | Very High |
+| DevOps Engineer | ₦12,000 | ₦18,000 | ₦27,000 | Very High |
+| Data Analyst | ₦8,000 | ₦13,000 | ₦18,000 | High |
+| Data Scientist | ₦11,000 | ₦18,000 | ₦27,000 | Very High |
+| Mobile Developer | ₦10,000 | ₦15,000 | ₦23,000 | High |
+| UI / UX Designer | ₦8,000 | ₦14,000 | ₦21,000 | High |
+| Product Manager | ₦12,000 | ₦20,000 | ₦29,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/nigeria/top-tech-jobs)

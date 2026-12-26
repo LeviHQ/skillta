@@ -24,6 +24,26 @@ Highest startup density per capita, elite cybersecurity ecosystem.
 | --- | --- | --- |
 | ILS | UTC+2 | Hebrew / English |
 
+## Salaries (ILS)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | ₪68,000 | ₪108,000 | ₪162,000 | Very High |
+| Frontend Developer | ₪59,000 | ₪95,000 | ₪144,000 | Very High |
+| Backend Developer | ₪63,000 | ₪104,000 | ₪158,000 | Very High |
+| Full Stack Developer | ₪63,000 | ₪104,000 | ₪153,000 | Very High |
+| QA Automation Engineer | ₪54,000 | ₪86,000 | ₪131,000 | High |
+| Cybersecurity Engineer | ₪72,000 | ₪117,000 | ₪176,000 | Very High |
+| Cloud Engineer | ₪77,000 | ₪122,000 | ₪180,000 | Very High |
+| AI Engineer | ₪86,000 | ₪140,000 | ₪216,000 | Very High |
+| Machine Learning Engineer | ₪81,000 | ₪135,000 | ₪207,000 | Very High |
+| DevOps Engineer | ₪77,000 | ₪117,000 | ₪176,000 | Very High |
+| Data Analyst | ₪50,000 | ₪81,000 | ₪117,000 | High |
+| Data Scientist | ₪72,000 | ₪117,000 | ₪176,000 | Very High |
+| Mobile Developer | ₪63,000 | ₪99,000 | ₪149,000 | High |
+| UI / UX Designer | ₪54,000 | ₪90,000 | ₪135,000 | High |
+| Product Manager | ₪77,000 | ₪126,000 | ₪189,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/israel/top-tech-jobs)

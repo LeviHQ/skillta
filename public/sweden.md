@@ -24,6 +24,26 @@ Home to unicorns like Spotify and Klarna, remote-first culture.
 | --- | --- | --- |
 | SEK | UTC+1 | Swedish / English |
 
+## Salaries (SEK)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | kr47,000 | kr74,000 | kr112,000 | Very High |
+| Frontend Developer | kr40,000 | kr65,000 | kr99,000 | Very High |
+| Backend Developer | kr43,000 | kr71,000 | kr109,000 | Very High |
+| Full Stack Developer | kr43,000 | kr71,000 | kr105,000 | Very High |
+| QA Automation Engineer | kr37,000 | kr59,000 | kr90,000 | High |
+| Cybersecurity Engineer | kr50,000 | kr81,000 | kr121,000 | Very High |
+| Cloud Engineer | kr53,000 | kr84,000 | kr124,000 | Very High |
+| AI Engineer | kr59,000 | kr96,000 | kr149,000 | Very High |
+| Machine Learning Engineer | kr56,000 | kr93,000 | kr143,000 | Very High |
+| DevOps Engineer | kr53,000 | kr81,000 | kr121,000 | Very High |
+| Data Analyst | kr34,000 | kr56,000 | kr81,000 | High |
+| Data Scientist | kr50,000 | kr81,000 | kr121,000 | Very High |
+| Mobile Developer | kr43,000 | kr68,000 | kr102,000 | High |
+| UI / UX Designer | kr37,000 | kr62,000 | kr93,000 | High |
+| Product Manager | kr53,000 | kr87,000 | kr130,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/sweden/top-tech-jobs)

@@ -23,6 +23,26 @@ Southeast Asia's largest digital economy with unicorn boom.
 | --- | --- | --- |
 | IDR | UTC+7 to UTC+9 | Bahasa / English |
 
+## Salaries (IDR)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | Rp14,000 | Rp22,000 | Rp32,000 | Very High |
+| Frontend Developer | Rp12,000 | Rp19,000 | Rp29,000 | Very High |
+| Backend Developer | Rp13,000 | Rp21,000 | Rp32,000 | Very High |
+| Full Stack Developer | Rp13,000 | Rp21,000 | Rp31,000 | Very High |
+| QA Automation Engineer | Rp11,000 | Rp17,000 | Rp26,000 | High |
+| Cybersecurity Engineer | Rp14,000 | Rp23,000 | Rp35,000 | Very High |
+| Cloud Engineer | Rp15,000 | Rp24,000 | Rp36,000 | Very High |
+| AI Engineer | Rp17,000 | Rp28,000 | Rp43,000 | Very High |
+| Machine Learning Engineer | Rp16,000 | Rp27,000 | Rp41,000 | Very High |
+| DevOps Engineer | Rp15,000 | Rp23,000 | Rp35,000 | Very High |
+| Data Analyst | Rp10,000 | Rp16,000 | Rp23,000 | High |
+| Data Scientist | Rp14,000 | Rp23,000 | Rp35,000 | Very High |
+| Mobile Developer | Rp13,000 | Rp20,000 | Rp30,000 | High |
+| UI / UX Designer | Rp11,000 | Rp18,000 | Rp27,000 | High |
+| Product Manager | Rp15,000 | Rp25,000 | Rp38,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/indonesia/top-tech-jobs)

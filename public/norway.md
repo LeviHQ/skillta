@@ -22,6 +22,26 @@ Highest work-life scores globally with strong energy and greentech.
 | --- | --- | --- |
 | NOK | UTC+1 | Norwegian / English |
 
+## Salaries (NOK)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | kr60,000 | kr96,000 | kr144,000 | Very High |
+| Frontend Developer | kr52,000 | kr84,000 | kr128,000 | Very High |
+| Backend Developer | kr56,000 | kr92,000 | kr140,000 | Very High |
+| Full Stack Developer | kr56,000 | kr92,000 | kr136,000 | Very High |
+| QA Automation Engineer | kr48,000 | kr76,000 | kr116,000 | High |
+| Cybersecurity Engineer | kr64,000 | kr104,000 | kr156,000 | Very High |
+| Cloud Engineer | kr68,000 | kr108,000 | kr160,000 | Very High |
+| AI Engineer | kr76,000 | kr124,000 | kr192,000 | Very High |
+| Machine Learning Engineer | kr72,000 | kr120,000 | kr184,000 | Very High |
+| DevOps Engineer | kr68,000 | kr104,000 | kr156,000 | Very High |
+| Data Analyst | kr44,000 | kr72,000 | kr104,000 | High |
+| Data Scientist | kr64,000 | kr104,000 | kr156,000 | Very High |
+| Mobile Developer | kr56,000 | kr88,000 | kr132,000 | High |
+| UI / UX Designer | kr48,000 | kr80,000 | kr120,000 | High |
+| Product Manager | kr68,000 | kr112,000 | kr168,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/norway/top-tech-jobs)

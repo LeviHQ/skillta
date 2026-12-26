@@ -22,6 +22,26 @@ Africa's most mature tech ecosystem with strong fintech and SaaS.
 | --- | --- | --- |
 | ZAR | UTC+2 | English |
 
+## Salaries (ZAR)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | R21,000 | R34,000 | R50,000 | Very High |
+| Frontend Developer | R18,000 | R29,000 | R45,000 | Very High |
+| Backend Developer | R20,000 | R32,000 | R49,000 | Very High |
+| Full Stack Developer | R20,000 | R32,000 | R48,000 | Very High |
+| QA Automation Engineer | R17,000 | R27,000 | R41,000 | High |
+| Cybersecurity Engineer | R22,000 | R36,000 | R55,000 | Very High |
+| Cloud Engineer | R24,000 | R38,000 | R56,000 | Very High |
+| AI Engineer | R27,000 | R43,000 | R67,000 | Very High |
+| Machine Learning Engineer | R25,000 | R42,000 | R64,000 | Very High |
+| DevOps Engineer | R24,000 | R36,000 | R55,000 | Very High |
+| Data Analyst | R15,000 | R25,000 | R36,000 | High |
+| Data Scientist | R22,000 | R36,000 | R55,000 | Very High |
+| Mobile Developer | R20,000 | R31,000 | R46,000 | High |
+| UI / UX Designer | R17,000 | R28,000 | R42,000 | High |
+| Product Manager | R24,000 | R39,000 | R59,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/south-africa/top-tech-jobs)

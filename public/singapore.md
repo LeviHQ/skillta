@@ -22,6 +22,26 @@ APAC HQ for global tech giants, strong fintech and Web3 ecosystem.
 | --- | --- | --- |
 | SGD | UTC+8 | English |
 
+## Salaries (SGD)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | S$64,000 | S$102,000 | S$153,000 | Very High |
+| Frontend Developer | S$55,000 | S$89,000 | S$136,000 | Very High |
+| Backend Developer | S$60,000 | S$98,000 | S$149,000 | Very High |
+| Full Stack Developer | S$60,000 | S$98,000 | S$145,000 | Very High |
+| QA Automation Engineer | S$51,000 | S$81,000 | S$123,000 | High |
+| Cybersecurity Engineer | S$68,000 | S$111,000 | S$166,000 | Very High |
+| Cloud Engineer | S$72,000 | S$115,000 | S$170,000 | Very High |
+| AI Engineer | S$81,000 | S$132,000 | S$204,000 | Very High |
+| Machine Learning Engineer | S$77,000 | S$128,000 | S$196,000 | Very High |
+| DevOps Engineer | S$72,000 | S$111,000 | S$166,000 | Very High |
+| Data Analyst | S$47,000 | S$77,000 | S$111,000 | High |
+| Data Scientist | S$68,000 | S$111,000 | S$166,000 | Very High |
+| Mobile Developer | S$60,000 | S$94,000 | S$140,000 | High |
+| UI / UX Designer | S$51,000 | S$85,000 | S$128,000 | High |
+| Product Manager | S$72,000 | S$119,000 | S$179,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/singapore/top-tech-jobs)

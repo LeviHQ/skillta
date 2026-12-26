@@ -26,6 +26,26 @@ Europe's engineering powerhouse with strong B2B, auto-tech and enterprise SaaS.
 | --- | --- | --- |
 | EUR | UTC+1 | German / English |
 
+## Salaries (EUR)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | €51,000 | €82,000 | €122,000 | Very High |
+| Frontend Developer | €44,000 | €71,000 | €109,000 | Very High |
+| Backend Developer | €48,000 | €78,000 | €119,000 | Very High |
+| Full Stack Developer | €48,000 | €78,000 | €116,000 | Very High |
+| QA Automation Engineer | €41,000 | €65,000 | €99,000 | High |
+| Cybersecurity Engineer | €54,000 | €88,000 | €133,000 | Very High |
+| Cloud Engineer | €58,000 | €92,000 | €136,000 | Very High |
+| AI Engineer | €65,000 | €105,000 | €163,000 | Very High |
+| Machine Learning Engineer | €61,000 | €102,000 | €156,000 | Very High |
+| DevOps Engineer | €58,000 | €88,000 | €133,000 | Very High |
+| Data Analyst | €37,000 | €61,000 | €88,000 | High |
+| Data Scientist | €54,000 | €88,000 | €133,000 | Very High |
+| Mobile Developer | €48,000 | €75,000 | €112,000 | High |
+| UI / UX Designer | €41,000 | €68,000 | €102,000 | High |
+| Product Manager | €58,000 | €95,000 | €143,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/germany/top-tech-jobs)

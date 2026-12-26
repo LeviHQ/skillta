@@ -22,6 +22,26 @@ European HQ hub for Google, Meta, Apple, Microsoft, Stripe.
 | --- | --- | --- |
 | EUR | UTC+0 | English |
 
+## Salaries (EUR)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | €54,000 | €86,000 | €130,000 | Very High |
+| Frontend Developer | €47,000 | €76,000 | €115,000 | Very High |
+| Backend Developer | €50,000 | €83,000 | €126,000 | Very High |
+| Full Stack Developer | €50,000 | €83,000 | €122,000 | Very High |
+| QA Automation Engineer | €43,000 | €68,000 | €104,000 | High |
+| Cybersecurity Engineer | €58,000 | €94,000 | €140,000 | Very High |
+| Cloud Engineer | €61,000 | €97,000 | €144,000 | Very High |
+| AI Engineer | €68,000 | €112,000 | €173,000 | Very High |
+| Machine Learning Engineer | €65,000 | €108,000 | €166,000 | Very High |
+| DevOps Engineer | €61,000 | €94,000 | €140,000 | Very High |
+| Data Analyst | €40,000 | €65,000 | €94,000 | High |
+| Data Scientist | €58,000 | €94,000 | €140,000 | Very High |
+| Mobile Developer | €50,000 | €79,000 | €119,000 | High |
+| UI / UX Designer | €43,000 | €72,000 | €108,000 | High |
+| Product Manager | €61,000 | €101,000 | €151,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/ireland/top-tech-jobs)

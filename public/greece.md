@@ -22,6 +22,26 @@ Rising EU tech scene with strong ML and shipping-tech niches.
 | --- | --- | --- |
 | EUR | UTC+2 | Greek / English |
 
+## Salaries (EUR)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | €27,000 | €43,000 | €65,000 | Very High |
+| Frontend Developer | €23,000 | €38,000 | €58,000 | Very High |
+| Backend Developer | €25,000 | €41,000 | €63,000 | Very High |
+| Full Stack Developer | €25,000 | €41,000 | €61,000 | Very High |
+| QA Automation Engineer | €22,000 | €34,000 | €52,000 | High |
+| Cybersecurity Engineer | €29,000 | €47,000 | €70,000 | Very High |
+| Cloud Engineer | €31,000 | €49,000 | €72,000 | Very High |
+| AI Engineer | €34,000 | €56,000 | €86,000 | Very High |
+| Machine Learning Engineer | €32,000 | €54,000 | €83,000 | Very High |
+| DevOps Engineer | €31,000 | €47,000 | €70,000 | Very High |
+| Data Analyst | €20,000 | €32,000 | €47,000 | High |
+| Data Scientist | €29,000 | €47,000 | €70,000 | Very High |
+| Mobile Developer | €25,000 | €40,000 | €59,000 | High |
+| UI / UX Designer | €22,000 | €36,000 | €54,000 | High |
+| Product Manager | €31,000 | €50,000 | €76,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/greece/top-tech-jobs)

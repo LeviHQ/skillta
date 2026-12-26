@@ -22,6 +22,26 @@ Strong central-European hub with cybersecurity and gaming.
 | --- | --- | --- |
 | CZK | UTC+1 | Czech / English |
 
+## Salaries (CZK)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | Kč32,000 | Kč50,000 | Kč76,000 | Very High |
+| Frontend Developer | Kč27,000 | Kč44,000 | Kč67,000 | Very High |
+| Backend Developer | Kč29,000 | Kč48,000 | Kč74,000 | Very High |
+| Full Stack Developer | Kč29,000 | Kč48,000 | Kč71,000 | Very High |
+| QA Automation Engineer | Kč25,000 | Kč40,000 | Kč61,000 | High |
+| Cybersecurity Engineer | Kč34,000 | Kč55,000 | Kč82,000 | Very High |
+| Cloud Engineer | Kč36,000 | Kč57,000 | Kč84,000 | Very High |
+| AI Engineer | Kč40,000 | Kč65,000 | Kč101,000 | Very High |
+| Machine Learning Engineer | Kč38,000 | Kč63,000 | Kč97,000 | Very High |
+| DevOps Engineer | Kč36,000 | Kč55,000 | Kč82,000 | Very High |
+| Data Analyst | Kč23,000 | Kč38,000 | Kč55,000 | High |
+| Data Scientist | Kč34,000 | Kč55,000 | Kč82,000 | Very High |
+| Mobile Developer | Kč29,000 | Kč46,000 | Kč69,000 | High |
+| UI / UX Designer | Kč25,000 | Kč42,000 | Kč63,000 | High |
+| Product Manager | Kč36,000 | Kč59,000 | Kč88,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/czech-republic/top-tech-jobs)

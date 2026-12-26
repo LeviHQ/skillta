@@ -23,6 +23,26 @@ Vision 2030 driving massive investment in cloud, AI and giga-projects.
 | --- | --- | --- |
 | SAR | UTC+3 | Arabic / English |
 
+## Salaries (SAR)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | SAR51,000 | SAR82,000 | SAR122,000 | Very High |
+| Frontend Developer | SAR44,000 | SAR71,000 | SAR109,000 | Very High |
+| Backend Developer | SAR48,000 | SAR78,000 | SAR119,000 | Very High |
+| Full Stack Developer | SAR48,000 | SAR78,000 | SAR116,000 | Very High |
+| QA Automation Engineer | SAR41,000 | SAR65,000 | SAR99,000 | High |
+| Cybersecurity Engineer | SAR54,000 | SAR88,000 | SAR133,000 | Very High |
+| Cloud Engineer | SAR58,000 | SAR92,000 | SAR136,000 | Very High |
+| AI Engineer | SAR65,000 | SAR105,000 | SAR163,000 | Very High |
+| Machine Learning Engineer | SAR61,000 | SAR102,000 | SAR156,000 | Very High |
+| DevOps Engineer | SAR58,000 | SAR88,000 | SAR133,000 | Very High |
+| Data Analyst | SAR37,000 | SAR61,000 | SAR88,000 | High |
+| Data Scientist | SAR54,000 | SAR88,000 | SAR133,000 | Very High |
+| Mobile Developer | SAR48,000 | SAR75,000 | SAR112,000 | High |
+| UI / UX Designer | SAR41,000 | SAR68,000 | SAR102,000 | High |
+| Product Manager | SAR58,000 | SAR95,000 | SAR143,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/saudi-arabia/top-tech-jobs)

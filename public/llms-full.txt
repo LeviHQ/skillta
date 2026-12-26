@@ -2,7 +2,7 @@
 
 > AI-powered career guidance for tech. Take our quiz to discover your ideal career path — frontend, backend, data science, AI/ML, cybersecurity & more. Get a personalized roadmap with 50+ career paths, salary insights & resources.
 
-Generated: 2026-11-10
+Generated: 2026-12-26
 
 This export is capped at 500,000 characters. The complete catalog is at https://www.skillta.tech/api/md/_catalog.
 

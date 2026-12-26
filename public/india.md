@@ -29,6 +29,26 @@ World's fastest growing tech workforce. Strong in services, product, and GCC hub
 | --- | --- | --- |
 | INR | UTC+5:30 | English / Hindi |
 
+## Salaries (INR)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | ₹14,000 | ₹22,000 | ₹32,000 | Very High |
+| Frontend Developer | ₹12,000 | ₹19,000 | ₹29,000 | Very High |
+| Backend Developer | ₹13,000 | ₹21,000 | ₹32,000 | Very High |
+| Full Stack Developer | ₹13,000 | ₹21,000 | ₹31,000 | Very High |
+| QA Automation Engineer | ₹11,000 | ₹17,000 | ₹26,000 | High |
+| Cybersecurity Engineer | ₹14,000 | ₹23,000 | ₹35,000 | Very High |
+| Cloud Engineer | ₹15,000 | ₹24,000 | ₹36,000 | Very High |
+| AI Engineer | ₹17,000 | ₹28,000 | ₹43,000 | Very High |
+| Machine Learning Engineer | ₹16,000 | ₹27,000 | ₹41,000 | Very High |
+| DevOps Engineer | ₹15,000 | ₹23,000 | ₹35,000 | Very High |
+| Data Analyst | ₹10,000 | ₹16,000 | ₹23,000 | High |
+| Data Scientist | ₹14,000 | ₹23,000 | ₹35,000 | Very High |
+| Mobile Developer | ₹13,000 | ₹20,000 | ₹30,000 | High |
+| UI / UX Designer | ₹11,000 | ₹18,000 | ₹27,000 | High |
+| Product Manager | ₹15,000 | ₹25,000 | ₹38,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/india/top-tech-jobs)

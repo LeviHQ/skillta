@@ -26,6 +26,26 @@ Europe's largest fintech and AI hub with strong startup funding.
 | --- | --- | --- |
 | GBP | UTC+0 | English |
 
+## Salaries (GBP)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | £56,000 | £90,000 | £135,000 | Very High |
+| Frontend Developer | £49,000 | £79,000 | £120,000 | Very High |
+| Backend Developer | £53,000 | £86,000 | £131,000 | Very High |
+| Full Stack Developer | £53,000 | £86,000 | £128,000 | Very High |
+| QA Automation Engineer | £45,000 | £71,000 | £109,000 | High |
+| Cybersecurity Engineer | £60,000 | £98,000 | £146,000 | Very High |
+| Cloud Engineer | £64,000 | £101,000 | £150,000 | Very High |
+| AI Engineer | £71,000 | £116,000 | £180,000 | Very High |
+| Machine Learning Engineer | £68,000 | £113,000 | £173,000 | Very High |
+| DevOps Engineer | £64,000 | £98,000 | £146,000 | Very High |
+| Data Analyst | £41,000 | £68,000 | £98,000 | High |
+| Data Scientist | £60,000 | £98,000 | £146,000 | Very High |
+| Mobile Developer | £53,000 | £83,000 | £124,000 | High |
+| UI / UX Designer | £45,000 | £75,000 | £113,000 | High |
+| Product Manager | £64,000 | £105,000 | £158,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/united-kingdom/top-tech-jobs)

@@ -21,6 +21,26 @@ Growing digital nomad and fintech ecosystem.
 | --- | --- | --- |
 | THB | UTC+7 | Thai / English |
 
+## Salaries (THB)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | ฿17,000 | ฿26,000 | ฿40,000 | Very High |
+| Frontend Developer | ฿14,000 | ฿23,000 | ฿35,000 | Very High |
+| Backend Developer | ฿15,000 | ฿25,000 | ฿39,000 | Very High |
+| Full Stack Developer | ฿15,000 | ฿25,000 | ฿37,000 | Very High |
+| QA Automation Engineer | ฿13,000 | ฿21,000 | ฿32,000 | High |
+| Cybersecurity Engineer | ฿18,000 | ฿29,000 | ฿43,000 | Very High |
+| Cloud Engineer | ฿19,000 | ฿30,000 | ฿44,000 | Very High |
+| AI Engineer | ฿21,000 | ฿34,000 | ฿53,000 | Very High |
+| Machine Learning Engineer | ฿20,000 | ฿33,000 | ฿51,000 | Very High |
+| DevOps Engineer | ฿19,000 | ฿29,000 | ฿43,000 | Very High |
+| Data Analyst | ฿12,000 | ฿20,000 | ฿29,000 | High |
+| Data Scientist | ฿18,000 | ฿29,000 | ฿43,000 | Very High |
+| Mobile Developer | ฿15,000 | ฿24,000 | ฿36,000 | High |
+| UI / UX Designer | ฿13,000 | ฿22,000 | ฿33,000 | High |
+| Product Manager | ฿19,000 | ฿31,000 | ฿46,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/thailand/top-tech-jobs)

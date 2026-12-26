@@ -21,6 +21,26 @@ Canonical: https://www.skillta.tech/kenya
 | --- | --- | --- |
 | KES | UTC+3 | English / Swahili |
 
+## Salaries (KES)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | KSh12,000 | KSh19,000 | KSh29,000 | Very High |
+| Frontend Developer | KSh10,000 | KSh17,000 | KSh26,000 | Very High |
+| Backend Developer | KSh11,000 | KSh18,000 | KSh28,000 | Very High |
+| Full Stack Developer | KSh11,000 | KSh18,000 | KSh27,000 | Very High |
+| QA Automation Engineer | KSh10,000 | KSh15,000 | KSh23,000 | High |
+| Cybersecurity Engineer | KSh13,000 | KSh21,000 | KSh31,000 | Very High |
+| Cloud Engineer | KSh14,000 | KSh22,000 | KSh32,000 | Very High |
+| AI Engineer | KSh15,000 | KSh25,000 | KSh38,000 | Very High |
+| Machine Learning Engineer | KSh14,000 | KSh24,000 | KSh37,000 | Very High |
+| DevOps Engineer | KSh14,000 | KSh21,000 | KSh31,000 | Very High |
+| Data Analyst | KSh9,000 | KSh14,000 | KSh21,000 | High |
+| Data Scientist | KSh13,000 | KSh21,000 | KSh31,000 | Very High |
+| Mobile Developer | KSh11,000 | KSh18,000 | KSh26,000 | High |
+| UI / UX Designer | KSh10,000 | KSh16,000 | KSh24,000 | High |
+| Product Manager | KSh14,000 | KSh22,000 | KSh34,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/kenya/top-tech-jobs)

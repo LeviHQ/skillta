@@ -29,6 +29,26 @@ Largest tech market globally with FAANG and 1000s of high-growth startups.
 | --- | --- | --- |
 | USD | UTC-5 to UTC-8 | English |
 
+## Salaries (USD)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | $75,000 | $120,000 | $180,000 | Very High |
+| Frontend Developer | $65,000 | $105,000 | $160,000 | Very High |
+| Backend Developer | $70,000 | $115,000 | $175,000 | Very High |
+| Full Stack Developer | $70,000 | $115,000 | $170,000 | Very High |
+| QA Automation Engineer | $60,000 | $95,000 | $145,000 | High |
+| Cybersecurity Engineer | $80,000 | $130,000 | $195,000 | Very High |
+| Cloud Engineer | $85,000 | $135,000 | $200,000 | Very High |
+| AI Engineer | $95,000 | $155,000 | $240,000 | Very High |
+| Machine Learning Engineer | $90,000 | $150,000 | $230,000 | Very High |
+| DevOps Engineer | $85,000 | $130,000 | $195,000 | Very High |
+| Data Analyst | $55,000 | $90,000 | $130,000 | High |
+| Data Scientist | $80,000 | $130,000 | $195,000 | Very High |
+| Mobile Developer | $70,000 | $110,000 | $165,000 | High |
+| UI / UX Designer | $60,000 | $100,000 | $150,000 | High |
+| Product Manager | $85,000 | $140,000 | $210,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/usa/top-tech-jobs)

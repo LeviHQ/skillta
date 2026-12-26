@@ -24,6 +24,26 @@ English-friendly workplaces and strong scale-up culture.
 | --- | --- | --- |
 | EUR | UTC+1 | Dutch / English |
 
+## Salaries (EUR)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | €53,000 | €84,000 | €126,000 | Very High |
+| Frontend Developer | €46,000 | €74,000 | €112,000 | Very High |
+| Backend Developer | €49,000 | €81,000 | €122,000 | Very High |
+| Full Stack Developer | €49,000 | €81,000 | €119,000 | Very High |
+| QA Automation Engineer | €42,000 | €67,000 | €102,000 | High |
+| Cybersecurity Engineer | €56,000 | €91,000 | €137,000 | Very High |
+| Cloud Engineer | €59,000 | €95,000 | €140,000 | Very High |
+| AI Engineer | €67,000 | €109,000 | €168,000 | Very High |
+| Machine Learning Engineer | €63,000 | €105,000 | €161,000 | Very High |
+| DevOps Engineer | €59,000 | €91,000 | €137,000 | Very High |
+| Data Analyst | €39,000 | €63,000 | €91,000 | High |
+| Data Scientist | €56,000 | €91,000 | €137,000 | Very High |
+| Mobile Developer | €49,000 | €77,000 | €115,000 | High |
+| UI / UX Designer | €42,000 | €70,000 | €105,000 | High |
+| Product Manager | €59,000 | €98,000 | €147,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/netherlands/top-tech-jobs)

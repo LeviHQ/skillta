@@ -27,6 +27,26 @@ Friendly immigration for tech + strong AI research ecosystem.
 | --- | --- | --- |
 | CAD | UTC-3.5 to UTC-8 | English / French |
 
+## Salaries (CAD)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | C$54,000 | C$86,000 | C$130,000 | Very High |
+| Frontend Developer | C$47,000 | C$76,000 | C$115,000 | Very High |
+| Backend Developer | C$50,000 | C$83,000 | C$126,000 | Very High |
+| Full Stack Developer | C$50,000 | C$83,000 | C$122,000 | Very High |
+| QA Automation Engineer | C$43,000 | C$68,000 | C$104,000 | High |
+| Cybersecurity Engineer | C$58,000 | C$94,000 | C$140,000 | Very High |
+| Cloud Engineer | C$61,000 | C$97,000 | C$144,000 | Very High |
+| AI Engineer | C$68,000 | C$112,000 | C$173,000 | Very High |
+| Machine Learning Engineer | C$65,000 | C$108,000 | C$166,000 | Very High |
+| DevOps Engineer | C$61,000 | C$94,000 | C$140,000 | Very High |
+| Data Analyst | C$40,000 | C$65,000 | C$94,000 | High |
+| Data Scientist | C$58,000 | C$94,000 | C$140,000 | Very High |
+| Mobile Developer | C$50,000 | C$79,000 | C$119,000 | High |
+| UI / UX Designer | C$43,000 | C$72,000 | C$108,000 | High |
+| Product Manager | C$61,000 | C$101,000 | C$151,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/canada/top-tech-jobs)

@@ -23,6 +23,26 @@ Digital nomad friendly with Web Summit and remote-first startups.
 | --- | --- | --- |
 | EUR | UTC+0 | Portuguese / English |
 
+## Salaries (EUR)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | €30,000 | €48,000 | €72,000 | Very High |
+| Frontend Developer | €26,000 | €42,000 | €64,000 | Very High |
+| Backend Developer | €28,000 | €46,000 | €70,000 | Very High |
+| Full Stack Developer | €28,000 | €46,000 | €68,000 | Very High |
+| QA Automation Engineer | €24,000 | €38,000 | €58,000 | High |
+| Cybersecurity Engineer | €32,000 | €52,000 | €78,000 | Very High |
+| Cloud Engineer | €34,000 | €54,000 | €80,000 | Very High |
+| AI Engineer | €38,000 | €62,000 | €96,000 | Very High |
+| Machine Learning Engineer | €36,000 | €60,000 | €92,000 | Very High |
+| DevOps Engineer | €34,000 | €52,000 | €78,000 | Very High |
+| Data Analyst | €22,000 | €36,000 | €52,000 | High |
+| Data Scientist | €32,000 | €52,000 | €78,000 | Very High |
+| Mobile Developer | €28,000 | €44,000 | €66,000 | High |
+| UI / UX Designer | €24,000 | €40,000 | €60,000 | High |
+| Product Manager | €34,000 | €56,000 | €84,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/portugal/top-tech-jobs)

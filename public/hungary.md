@@ -21,6 +21,26 @@ Strong CEE tech hub with automotive-tech and SaaS.
 | --- | --- | --- |
 | HUF | UTC+1 | Hungarian / English |
 
+## Salaries (HUF)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | Ft26,000 | Ft41,000 | Ft61,000 | Very High |
+| Frontend Developer | Ft22,000 | Ft36,000 | Ft54,000 | Very High |
+| Backend Developer | Ft24,000 | Ft39,000 | Ft60,000 | Very High |
+| Full Stack Developer | Ft24,000 | Ft39,000 | Ft58,000 | Very High |
+| QA Automation Engineer | Ft20,000 | Ft32,000 | Ft49,000 | High |
+| Cybersecurity Engineer | Ft27,000 | Ft44,000 | Ft66,000 | Very High |
+| Cloud Engineer | Ft29,000 | Ft46,000 | Ft68,000 | Very High |
+| AI Engineer | Ft32,000 | Ft53,000 | Ft82,000 | Very High |
+| Machine Learning Engineer | Ft31,000 | Ft51,000 | Ft78,000 | Very High |
+| DevOps Engineer | Ft29,000 | Ft44,000 | Ft66,000 | Very High |
+| Data Analyst | Ft19,000 | Ft31,000 | Ft44,000 | High |
+| Data Scientist | Ft27,000 | Ft44,000 | Ft66,000 | Very High |
+| Mobile Developer | Ft24,000 | Ft37,000 | Ft56,000 | High |
+| UI / UX Designer | Ft20,000 | Ft34,000 | Ft51,000 | High |
+| Product Manager | Ft29,000 | Ft48,000 | Ft71,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/hungary/top-tech-jobs)

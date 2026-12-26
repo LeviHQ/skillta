@@ -22,6 +22,26 @@ Central European hub with strong industrial and SaaS scene.
 | --- | --- | --- |
 | EUR | UTC+1 | German / English |
 
+## Salaries (EUR)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | €50,000 | €79,000 | €119,000 | Very High |
+| Frontend Developer | €43,000 | €69,000 | €106,000 | Very High |
+| Backend Developer | €46,000 | €76,000 | €116,000 | Very High |
+| Full Stack Developer | €46,000 | €76,000 | €112,000 | Very High |
+| QA Automation Engineer | €40,000 | €63,000 | €96,000 | High |
+| Cybersecurity Engineer | €53,000 | €86,000 | €129,000 | Very High |
+| Cloud Engineer | €56,000 | €89,000 | €132,000 | Very High |
+| AI Engineer | €63,000 | €102,000 | €158,000 | Very High |
+| Machine Learning Engineer | €59,000 | €99,000 | €152,000 | Very High |
+| DevOps Engineer | €56,000 | €86,000 | €129,000 | Very High |
+| Data Analyst | €36,000 | €59,000 | €86,000 | High |
+| Data Scientist | €53,000 | €86,000 | €129,000 | Very High |
+| Mobile Developer | €46,000 | €73,000 | €109,000 | High |
+| UI / UX Designer | €40,000 | €66,000 | €99,000 | High |
+| Product Manager | €56,000 | €92,000 | €139,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/austria/top-tech-jobs)

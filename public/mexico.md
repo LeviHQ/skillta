@@ -24,6 +24,26 @@ Nearshoring destination for US firms, growing SaaS and fintech scene.
 | --- | --- | --- |
 | MXN | UTC-6 | Spanish / English |
 
+## Salaries (MXN)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | MX$24,000 | MX$38,000 | MX$58,000 | Very High |
+| Frontend Developer | MX$21,000 | MX$34,000 | MX$51,000 | Very High |
+| Backend Developer | MX$22,000 | MX$37,000 | MX$56,000 | Very High |
+| Full Stack Developer | MX$22,000 | MX$37,000 | MX$54,000 | Very High |
+| QA Automation Engineer | MX$19,000 | MX$30,000 | MX$46,000 | High |
+| Cybersecurity Engineer | MX$26,000 | MX$42,000 | MX$62,000 | Very High |
+| Cloud Engineer | MX$27,000 | MX$43,000 | MX$64,000 | Very High |
+| AI Engineer | MX$30,000 | MX$50,000 | MX$77,000 | Very High |
+| Machine Learning Engineer | MX$29,000 | MX$48,000 | MX$74,000 | Very High |
+| DevOps Engineer | MX$27,000 | MX$42,000 | MX$62,000 | Very High |
+| Data Analyst | MX$18,000 | MX$29,000 | MX$42,000 | High |
+| Data Scientist | MX$26,000 | MX$42,000 | MX$62,000 | Very High |
+| Mobile Developer | MX$22,000 | MX$35,000 | MX$53,000 | High |
+| UI / UX Designer | MX$19,000 | MX$32,000 | MX$48,000 | High |
+| Product Manager | MX$27,000 | MX$45,000 | MX$67,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/mexico/top-tech-jobs)

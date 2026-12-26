@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
-import { headFor, roadmapRoutes, staticRoutes } from "./prerender";
+import { countryRoutes, countrySectionRoutes, headFor, roadmapRoutes, staticRoutes } from "./prerender";
 import { createMarkdownRegistry, renderMarkdownPage } from "../src/lib/markdown/registry";
 import { discoveryFiles } from "../src/lib/markdown/discovery";
 import { getResearchFindings, getResearchStats } from "../src/lib/researchStats";
@@ -35,10 +35,33 @@ describe("Public research publication", () => {
   });
   it("applies identical private-path restrictions to named AI crawlers", () => {
     const robots = discoveryFiles(pages, "2099-01-01").robots;
-    expect(robots.match(/Allow: \/\n/g)).toHaveLength(1);
+    expect(robots.match(/Allow: \/\n/g)).toHaveLength(2);
     for (const bot of ["*", "GPTBot", "ClaudeBot", "Google-Extended", "Applebot-Extended", "OAI-SearchBot", "PerplexityBot"]) expect(robots).toContain(`User-agent: ${bot}\n`);
     expect(robots).toContain("Disallow: /dashboard\n");
     expect(robots).toContain("Disallow: /results\n");
+  });
+  it("keeps Markdown copies away from Google only", () => {
+    const robots = discoveryFiles(pages, "2099-01-01").robots;
+    const [shared, google] = robots.split("User-agent: Googlebot\n");
+    expect(google).toContain("Disallow: /*.md$\n");
+    expect(google).toContain("Disallow: /dashboard\n");
+    expect(shared).not.toContain(".md");
+    expect(shared).toContain("User-agent: GPTBot\n");
+  });
+  it("consolidates country sub-sections into the country page for search engines", () => {
+    const sitemap = readFileSync("public/sitemap.xml", "utf8");
+    const sections = countrySectionRoutes();
+    expect(sections.length).toBeGreaterThan(0);
+    for (const route of sections) {
+      const hub = `https://www.skillta.tech/${route.path.split("/")[1]}`;
+      expect(headFor(route)).toContain(`<link rel="canonical" href="${hub}" />`);
+      expect(sitemap).not.toContain(`<loc>https://www.skillta.tech${route.path}</loc>`);
+    }
+    for (const route of countryRoutes()) {
+      expect(headFor(route)).toContain(`<link rel="canonical" href="https://www.skillta.tech${route.path}" />`);
+      expect(sitemap).toContain(`<loc>https://www.skillta.tech${route.path}</loc>`);
+      expect(route.body).toContain("Junior");
+    }
   });
   it("never substitutes generation time for the catalog source version", () => {
     const files = discoveryFiles(pages, "2099-01-01");

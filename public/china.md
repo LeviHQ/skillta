@@ -26,6 +26,26 @@ Massive domestic tech market, AI and mobile-first innovation.
 | --- | --- | --- |
 | CNY | UTC+8 | Mandarin / English |
 
+## Salaries (CNY)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | ¥41,000 | ¥66,000 | ¥99,000 | Very High |
+| Frontend Developer | ¥36,000 | ¥58,000 | ¥88,000 | Very High |
+| Backend Developer | ¥39,000 | ¥63,000 | ¥96,000 | Very High |
+| Full Stack Developer | ¥39,000 | ¥63,000 | ¥94,000 | Very High |
+| QA Automation Engineer | ¥33,000 | ¥52,000 | ¥80,000 | High |
+| Cybersecurity Engineer | ¥44,000 | ¥72,000 | ¥107,000 | Very High |
+| Cloud Engineer | ¥47,000 | ¥74,000 | ¥110,000 | Very High |
+| AI Engineer | ¥52,000 | ¥85,000 | ¥132,000 | Very High |
+| Machine Learning Engineer | ¥50,000 | ¥83,000 | ¥127,000 | Very High |
+| DevOps Engineer | ¥47,000 | ¥72,000 | ¥107,000 | Very High |
+| Data Analyst | ¥30,000 | ¥50,000 | ¥72,000 | High |
+| Data Scientist | ¥44,000 | ¥72,000 | ¥107,000 | Very High |
+| Mobile Developer | ¥39,000 | ¥61,000 | ¥91,000 | High |
+| UI / UX Designer | ¥33,000 | ¥55,000 | ¥83,000 | High |
+| Product Manager | ¥47,000 | ¥77,000 | ¥116,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/china/top-tech-jobs)

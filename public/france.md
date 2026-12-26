@@ -24,6 +24,26 @@ Aggressive government support for AI and deep tech via 'La French Tech'.
 | --- | --- | --- |
 | EUR | UTC+1 | French / English |
 
+## Salaries (EUR)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | €47,000 | €74,000 | €112,000 | Very High |
+| Frontend Developer | €40,000 | €65,000 | €99,000 | Very High |
+| Backend Developer | €43,000 | €71,000 | €109,000 | Very High |
+| Full Stack Developer | €43,000 | €71,000 | €105,000 | Very High |
+| QA Automation Engineer | €37,000 | €59,000 | €90,000 | High |
+| Cybersecurity Engineer | €50,000 | €81,000 | €121,000 | Very High |
+| Cloud Engineer | €53,000 | €84,000 | €124,000 | Very High |
+| AI Engineer | €59,000 | €96,000 | €149,000 | Very High |
+| Machine Learning Engineer | €56,000 | €93,000 | €143,000 | Very High |
+| DevOps Engineer | €53,000 | €81,000 | €121,000 | Very High |
+| Data Analyst | €34,000 | €56,000 | €81,000 | High |
+| Data Scientist | €50,000 | €81,000 | €121,000 | Very High |
+| Mobile Developer | €43,000 | €68,000 | €102,000 | High |
+| UI / UX Designer | €37,000 | €62,000 | €93,000 | High |
+| Product Manager | €53,000 | €87,000 | €130,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/france/top-tech-jobs)

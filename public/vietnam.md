@@ -24,6 +24,26 @@ Fast-rising offshore engineering hub with strong mobile scene.
 | --- | --- | --- |
 | VND | UTC+7 | Vietnamese / English |
 
+## Salaries (VND)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | ₫11,000 | ₫18,000 | ₫27,000 | Very High |
+| Frontend Developer | ₫10,000 | ₫16,000 | ₫24,000 | Very High |
+| Backend Developer | ₫11,000 | ₫17,000 | ₫26,000 | Very High |
+| Full Stack Developer | ₫11,000 | ₫17,000 | ₫26,000 | Very High |
+| QA Automation Engineer | ₫9,000 | ₫14,000 | ₫22,000 | High |
+| Cybersecurity Engineer | ₫12,000 | ₫20,000 | ₫29,000 | Very High |
+| Cloud Engineer | ₫13,000 | ₫20,000 | ₫30,000 | Very High |
+| AI Engineer | ₫14,000 | ₫23,000 | ₫36,000 | Very High |
+| Machine Learning Engineer | ₫14,000 | ₫23,000 | ₫35,000 | Very High |
+| DevOps Engineer | ₫13,000 | ₫20,000 | ₫29,000 | Very High |
+| Data Analyst | ₫8,000 | ₫14,000 | ₫20,000 | High |
+| Data Scientist | ₫12,000 | ₫20,000 | ₫29,000 | Very High |
+| Mobile Developer | ₫11,000 | ₫17,000 | ₫25,000 | High |
+| UI / UX Designer | ₫9,000 | ₫15,000 | ₫23,000 | High |
+| Product Manager | ₫13,000 | ₫21,000 | ₫32,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/vietnam/top-tech-jobs)

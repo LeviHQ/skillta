@@ -24,6 +24,26 @@ Largest LATAM tech market with booming fintech (Nubank).
 | --- | --- | --- |
 | BRL | UTC-3 | Portuguese / English |
 
+## Salaries (BRL)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | R$17,000 | R$26,000 | R$40,000 | Very High |
+| Frontend Developer | R$14,000 | R$23,000 | R$35,000 | Very High |
+| Backend Developer | R$15,000 | R$25,000 | R$39,000 | Very High |
+| Full Stack Developer | R$15,000 | R$25,000 | R$37,000 | Very High |
+| QA Automation Engineer | R$13,000 | R$21,000 | R$32,000 | High |
+| Cybersecurity Engineer | R$18,000 | R$29,000 | R$43,000 | Very High |
+| Cloud Engineer | R$19,000 | R$30,000 | R$44,000 | Very High |
+| AI Engineer | R$21,000 | R$34,000 | R$53,000 | Very High |
+| Machine Learning Engineer | R$20,000 | R$33,000 | R$51,000 | Very High |
+| DevOps Engineer | R$19,000 | R$29,000 | R$43,000 | Very High |
+| Data Analyst | R$12,000 | R$20,000 | R$29,000 | High |
+| Data Scientist | R$18,000 | R$29,000 | R$43,000 | Very High |
+| Mobile Developer | R$15,000 | R$24,000 | R$36,000 | High |
+| UI / UX Designer | R$13,000 | R$22,000 | R$33,000 | High |
+| Product Manager | R$19,000 | R$31,000 | R$46,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/brazil/top-tech-jobs)

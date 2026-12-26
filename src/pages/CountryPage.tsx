@@ -35,6 +35,8 @@ export default function CountryPage() {
 
   const baseUrl = getBaseUrl();
   const path = sectionSlug ? `/${country.slug}/${sectionSlug}` : `/${country.slug}`;
+  // Sub-sections consolidate into the country hub for search engines.
+  const canonicalUrl = `${baseUrl}/${country.slug}`;
   const { title, description } = getCountryMeta(currentSection.key, country.name);
 
   return (
@@ -43,10 +45,10 @@ export default function CountryPage() {
         <title>{title}</title>
         <meta name="description" content={description} />
         <meta name="keywords" content={`${country.name} tech jobs, ${country.name} software engineer salary, ${country.name} tech career, tech roadmap ${country.name}, ${currentSection.title} ${country.name} 2027`} />
-        <link rel="canonical" href={`${baseUrl}${path}`} />
+        <link rel="canonical" href={canonicalUrl} />
         <meta property="og:title" content={title} />
         <meta property="og:description" content={description} />
-        <meta property="og:url" content={`${baseUrl}${path}`} />
+        <meta property="og:url" content={canonicalUrl} />
         <meta property="og:type" content="article" />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
@@ -123,6 +125,39 @@ export default function CountryPage() {
               <p className="text-sm text-muted-foreground mt-1">{country.marketNote}</p>
             </div>
           </div>
+        </div>
+
+        <H3><TrendingUp className="w-4 h-4 text-primary" /> {country.name} tech salaries at a glance (2027)</H3>
+        <P>
+          Gross yearly pay in <b>{country.currency}</b>, calibrated to the {country.name} market. Actual numbers vary by
+          city, company tier and remote status.
+        </P>
+        <div className="overflow-x-auto border border-border rounded-xl mb-4" data-testid="country-salary-snapshot">
+          <table className="w-full text-sm">
+            <thead className="bg-secondary/40">
+              <tr>
+                <th className="text-left p-3 font-semibold">Role</th>
+                <th className="text-right p-3 font-semibold">Junior</th>
+                <th className="text-right p-3 font-semibold">Mid</th>
+                <th className="text-right p-3 font-semibold">Senior</th>
+                <th className="text-right p-3 font-semibold">Demand</th>
+              </tr>
+            </thead>
+            <tbody>
+              {ROLES.map((r) => {
+                const b = getRoleSalaryBand(country, r);
+                return (
+                  <tr key={r.role} className="border-t border-border">
+                    <td className="p-3 font-medium text-foreground">{r.role}</td>
+                    <td className="p-3 text-right font-mono text-muted-foreground">{b.junior}</td>
+                    <td className="p-3 text-right font-mono text-primary font-semibold">{b.mid}</td>
+                    <td className="p-3 text-right font-mono text-foreground">{b.senior}</td>
+                    <td className="p-3 text-right text-muted-foreground whitespace-nowrap">{r.demand}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
         </div>
 
         <H3><Sparkles className="w-4 h-4 text-primary" /> What this guide covers</H3>

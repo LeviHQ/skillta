@@ -22,6 +22,26 @@ Latin America's engineering hub — dollar-paid remote roles are huge.
 | --- | --- | --- |
 | USD | UTC-3 | Spanish / English |
 
+## Salaries (USD)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | US$21,000 | US$34,000 | US$50,000 | Very High |
+| Frontend Developer | US$18,000 | US$29,000 | US$45,000 | Very High |
+| Backend Developer | US$20,000 | US$32,000 | US$49,000 | Very High |
+| Full Stack Developer | US$20,000 | US$32,000 | US$48,000 | Very High |
+| QA Automation Engineer | US$17,000 | US$27,000 | US$41,000 | High |
+| Cybersecurity Engineer | US$22,000 | US$36,000 | US$55,000 | Very High |
+| Cloud Engineer | US$24,000 | US$38,000 | US$56,000 | Very High |
+| AI Engineer | US$27,000 | US$43,000 | US$67,000 | Very High |
+| Machine Learning Engineer | US$25,000 | US$42,000 | US$64,000 | Very High |
+| DevOps Engineer | US$24,000 | US$36,000 | US$55,000 | Very High |
+| Data Analyst | US$15,000 | US$25,000 | US$36,000 | High |
+| Data Scientist | US$22,000 | US$36,000 | US$55,000 | Very High |
+| Mobile Developer | US$20,000 | US$31,000 | US$46,000 | High |
+| UI / UX Designer | US$17,000 | US$28,000 | US$42,000 | High |
+| Product Manager | US$24,000 | US$39,000 | US$59,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/argentina/top-tech-jobs)

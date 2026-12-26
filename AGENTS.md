@@ -16,3 +16,4 @@
 - Routed content pages use a wrapping, top-right visible breadcrumb; the homepage and 404 page intentionally omit it for a cleaner entry state.
 - Advertising eligibility is centralized in PlanContext with account-scoped entitlement resolution; ad components never request scripts while auth or paid status is unknown, preventing paid-user ad flashes and stale-account leakage.
 - Responsive advertising runs in a sandboxed iframe per placement so third-party globals cannot collide and unmounting stops the placement without a full-page reload.
+- Country sub-section pages stay reachable but canonicalise to their country hub and stay out of the sitemap, and the hub carries the country-specific salary data, so search engines see one strong page per country. Googlebot gets its own robots group that also blocks `*.md`; AI crawlers keep Markdown access.

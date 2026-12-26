@@ -66,6 +66,8 @@ const MAX_PAGES = Number(process.env.PRERENDER_MAX ?? 5000);
 
 interface Route {
   path: string;
+  /** Page that search engines should treat as the primary version; defaults to path. */
+  canonicalPath?: string;
   title: string;
   description: string;
   keywords?: string;
@@ -581,7 +583,7 @@ ${siteNav}`),
   }));
 }
 
-function countryRoutes(): Route[] {
+export function countryRoutes(): Route[] {
   return COUNTRIES.map((country) => {
     const { title, description } = getCountryMeta("overview", country.name);
     return {
@@ -603,6 +605,12 @@ function countryRoutes(): Route[] {
 <ul>${country.techHubs.map((h) => `<li>${esc(h)}</li>`).join("")}</ul>
 <h2>Top local employers</h2>
 <ul>${country.topCompaniesLocal.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>
+<h2>${esc(country.name)} tech salaries 2027 (${esc(country.currency)})</h2>
+<table><thead><tr><th>Role</th><th>Junior</th><th>Mid</th><th>Senior</th><th>Demand</th></tr></thead><tbody>${ROLES.map((r) => {
+  const b = getRoleSalaryBand(country, r);
+  return `<tr><td>${esc(r.role)}</td><td>${esc(b.junior)}</td><td>${esc(b.mid)}</td><td>${esc(b.senior)}</td><td>${esc(r.demand)}, ${esc(r.growth)}</td></tr>`;
+}).join("")}</tbody></table>
+<p>Figures are annual gross bands scaled to the ${esc(country.name)} market. Try the ${link("/salary-predictor", "free salary predictor")} for a personalized estimate.</p>
 <h2>Sections in this guide</h2>
 <ul>
 ${[
@@ -628,7 +636,7 @@ ${siteNav}`),
 }
 
 /** /:country/:section — 9 sub-sections per country. */
-function countrySectionRoutes(): Route[] {
+export function countrySectionRoutes(): Route[] {
   const routes: Route[] = [];
 
   for (const country of COUNTRIES) {
@@ -712,6 +720,8 @@ function countrySectionRoutes(): Route[] {
 
       routes.push({
         path,
+        // Sub-sections consolidate into the country hub for search engines.
+        canonicalPath: `/${country.slug}`,
         title,
         description,
         keywords: `${country.name} tech jobs, ${country.name} software engineer salary, ${country.name} tech career, tech roadmap ${country.name}, ${section.title} ${country.name} 2027`,
@@ -745,7 +755,8 @@ ${siteNav}`),
 /* ------------------------------------------------------------------ write */
 
 export function headFor(route: Route): string {
-  const url = `${BASE}${route.path === "/" ? "/" : route.path}`;
+  const canonical = route.canonicalPath ?? route.path;
+  const url = `${BASE}${canonical === "/" ? "/" : canonical}`;
   const ogImage = `${BASE}${SITE_CONFIG.ogImage}`;
   const tags = [
     `<title>${esc(route.title)}</title>`,

@@ -24,6 +24,26 @@ High demand for cloud, cybersecurity and data engineering roles.
 | --- | --- | --- |
 | AUD | UTC+8 to UTC+11 | English |
 
+## Salaries (AUD)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | A$59,000 | A$94,000 | A$140,000 | Very High |
+| Frontend Developer | A$51,000 | A$82,000 | A$125,000 | Very High |
+| Backend Developer | A$55,000 | A$90,000 | A$137,000 | Very High |
+| Full Stack Developer | A$55,000 | A$90,000 | A$133,000 | Very High |
+| QA Automation Engineer | A$47,000 | A$74,000 | A$113,000 | High |
+| Cybersecurity Engineer | A$62,000 | A$101,000 | A$152,000 | Very High |
+| Cloud Engineer | A$66,000 | A$105,000 | A$156,000 | Very High |
+| AI Engineer | A$74,000 | A$121,000 | A$187,000 | Very High |
+| Machine Learning Engineer | A$70,000 | A$117,000 | A$179,000 | Very High |
+| DevOps Engineer | A$66,000 | A$101,000 | A$152,000 | Very High |
+| Data Analyst | A$43,000 | A$70,000 | A$101,000 | High |
+| Data Scientist | A$62,000 | A$101,000 | A$152,000 | Very High |
+| Mobile Developer | A$55,000 | A$86,000 | A$129,000 | High |
+| UI / UX Designer | A$47,000 | A$78,000 | A$117,000 | High |
+| Product Manager | A$66,000 | A$109,000 | A$164,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/australia/top-tech-jobs)

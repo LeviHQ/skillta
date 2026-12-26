@@ -24,6 +24,26 @@ Highest tech salaries in Europe, strong in banking-tech and quant.
 | --- | --- | --- |
 | CHF | UTC+1 | German / French / English |
 
+## Salaries (CHF)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | CHF86,000 | CHF138,000 | CHF207,000 | Very High |
+| Frontend Developer | CHF75,000 | CHF121,000 | CHF184,000 | Very High |
+| Backend Developer | CHF81,000 | CHF132,000 | CHF201,000 | Very High |
+| Full Stack Developer | CHF81,000 | CHF132,000 | CHF195,000 | Very High |
+| QA Automation Engineer | CHF69,000 | CHF109,000 | CHF167,000 | High |
+| Cybersecurity Engineer | CHF92,000 | CHF150,000 | CHF224,000 | Very High |
+| Cloud Engineer | CHF98,000 | CHF155,000 | CHF230,000 | Very High |
+| AI Engineer | CHF109,000 | CHF178,000 | CHF276,000 | Very High |
+| Machine Learning Engineer | CHF103,000 | CHF173,000 | CHF265,000 | Very High |
+| DevOps Engineer | CHF98,000 | CHF150,000 | CHF224,000 | Very High |
+| Data Analyst | CHF63,000 | CHF103,000 | CHF150,000 | High |
+| Data Scientist | CHF92,000 | CHF150,000 | CHF224,000 | Very High |
+| Mobile Developer | CHF81,000 | CHF126,000 | CHF190,000 | High |
+| UI / UX Designer | CHF69,000 | CHF115,000 | CHF173,000 | High |
+| Product Manager | CHF98,000 | CHF161,000 | CHF241,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/switzerland/top-tech-jobs)

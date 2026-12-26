@@ -22,6 +22,26 @@ Cost-effective APAC hub for shared services and product engineering.
 | --- | --- | --- |
 | MYR | UTC+8 | English / Malay |
 
+## Salaries (MYR)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | RM19,000 | RM30,000 | RM45,000 | Very High |
+| Frontend Developer | RM16,000 | RM26,000 | RM40,000 | Very High |
+| Backend Developer | RM18,000 | RM29,000 | RM44,000 | Very High |
+| Full Stack Developer | RM18,000 | RM29,000 | RM43,000 | Very High |
+| QA Automation Engineer | RM15,000 | RM24,000 | RM36,000 | High |
+| Cybersecurity Engineer | RM20,000 | RM33,000 | RM49,000 | Very High |
+| Cloud Engineer | RM21,000 | RM34,000 | RM50,000 | Very High |
+| AI Engineer | RM24,000 | RM39,000 | RM60,000 | Very High |
+| Machine Learning Engineer | RM23,000 | RM38,000 | RM58,000 | Very High |
+| DevOps Engineer | RM21,000 | RM33,000 | RM49,000 | Very High |
+| Data Analyst | RM14,000 | RM23,000 | RM33,000 | High |
+| Data Scientist | RM20,000 | RM33,000 | RM49,000 | Very High |
+| Mobile Developer | RM18,000 | RM28,000 | RM41,000 | High |
+| UI / UX Designer | RM15,000 | RM25,000 | RM38,000 | High |
+| Product Manager | RM21,000 | RM35,000 | RM53,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/malaysia/top-tech-jobs)

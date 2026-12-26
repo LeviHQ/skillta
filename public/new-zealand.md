@@ -22,6 +22,26 @@ High quality of life with growing SaaS and AR/VR scene.
 | --- | --- | --- |
 | NZD | UTC+12 | English |
 
+## Salaries (NZD)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | NZ$45,000 | NZ$72,000 | NZ$108,000 | Very High |
+| Frontend Developer | NZ$39,000 | NZ$63,000 | NZ$96,000 | Very High |
+| Backend Developer | NZ$42,000 | NZ$69,000 | NZ$105,000 | Very High |
+| Full Stack Developer | NZ$42,000 | NZ$69,000 | NZ$102,000 | Very High |
+| QA Automation Engineer | NZ$36,000 | NZ$57,000 | NZ$87,000 | High |
+| Cybersecurity Engineer | NZ$48,000 | NZ$78,000 | NZ$117,000 | Very High |
+| Cloud Engineer | NZ$51,000 | NZ$81,000 | NZ$120,000 | Very High |
+| AI Engineer | NZ$57,000 | NZ$93,000 | NZ$144,000 | Very High |
+| Machine Learning Engineer | NZ$54,000 | NZ$90,000 | NZ$138,000 | Very High |
+| DevOps Engineer | NZ$51,000 | NZ$78,000 | NZ$117,000 | Very High |
+| Data Analyst | NZ$33,000 | NZ$54,000 | NZ$78,000 | High |
+| Data Scientist | NZ$48,000 | NZ$78,000 | NZ$117,000 | Very High |
+| Mobile Developer | NZ$42,000 | NZ$66,000 | NZ$99,000 | High |
+| UI / UX Designer | NZ$36,000 | NZ$60,000 | NZ$90,000 | High |
+| Product Manager | NZ$51,000 | NZ$84,000 | NZ$126,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/new-zealand/top-tech-jobs)

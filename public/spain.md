@@ -24,6 +24,26 @@ Growing remote-first tech scene with EU access and low COL.
 | --- | --- | --- |
 | EUR | UTC+1 | Spanish / English |
 
+## Salaries (EUR)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | €34,000 | €54,000 | €81,000 | Very High |
+| Frontend Developer | €29,000 | €47,000 | €72,000 | Very High |
+| Backend Developer | €32,000 | €52,000 | €79,000 | Very High |
+| Full Stack Developer | €32,000 | €52,000 | €77,000 | Very High |
+| QA Automation Engineer | €27,000 | €43,000 | €65,000 | High |
+| Cybersecurity Engineer | €36,000 | €59,000 | €88,000 | Very High |
+| Cloud Engineer | €38,000 | €61,000 | €90,000 | Very High |
+| AI Engineer | €43,000 | €70,000 | €108,000 | Very High |
+| Machine Learning Engineer | €41,000 | €68,000 | €104,000 | Very High |
+| DevOps Engineer | €38,000 | €59,000 | €88,000 | Very High |
+| Data Analyst | €25,000 | €41,000 | €59,000 | High |
+| Data Scientist | €36,000 | €59,000 | €88,000 | Very High |
+| Mobile Developer | €32,000 | €50,000 | €74,000 | High |
+| UI / UX Designer | €27,000 | €45,000 | €68,000 | High |
+| Product Manager | €38,000 | €63,000 | €95,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/spain/top-tech-jobs)

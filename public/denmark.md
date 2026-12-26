@@ -21,6 +21,26 @@ Nordic tech leader with strong work-life balance and healthtech.
 | --- | --- | --- |
 | DKK | UTC+1 | Danish / English |
 
+## Salaries (DKK)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | kr54,000 | kr86,000 | kr130,000 | Very High |
+| Frontend Developer | kr47,000 | kr76,000 | kr115,000 | Very High |
+| Backend Developer | kr50,000 | kr83,000 | kr126,000 | Very High |
+| Full Stack Developer | kr50,000 | kr83,000 | kr122,000 | Very High |
+| QA Automation Engineer | kr43,000 | kr68,000 | kr104,000 | High |
+| Cybersecurity Engineer | kr58,000 | kr94,000 | kr140,000 | Very High |
+| Cloud Engineer | kr61,000 | kr97,000 | kr144,000 | Very High |
+| AI Engineer | kr68,000 | kr112,000 | kr173,000 | Very High |
+| Machine Learning Engineer | kr65,000 | kr108,000 | kr166,000 | Very High |
+| DevOps Engineer | kr61,000 | kr94,000 | kr140,000 | Very High |
+| Data Analyst | kr40,000 | kr65,000 | kr94,000 | High |
+| Data Scientist | kr58,000 | kr94,000 | kr140,000 | Very High |
+| Mobile Developer | kr50,000 | kr79,000 | kr119,000 | High |
+| UI / UX Designer | kr43,000 | kr72,000 | kr108,000 | High |
+| Product Manager | kr61,000 | kr101,000 | kr151,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/denmark/top-tech-jobs)

@@ -23,6 +23,26 @@ EU institutional hub — strong in enterprise and govtech.
 | --- | --- | --- |
 | EUR | UTC+1 | Dutch / French / English |
 
+## Salaries (EUR)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | €49,000 | €78,000 | €117,000 | Very High |
+| Frontend Developer | €42,000 | €68,000 | €104,000 | Very High |
+| Backend Developer | €46,000 | €75,000 | €114,000 | Very High |
+| Full Stack Developer | €46,000 | €75,000 | €111,000 | Very High |
+| QA Automation Engineer | €39,000 | €62,000 | €94,000 | High |
+| Cybersecurity Engineer | €52,000 | €85,000 | €127,000 | Very High |
+| Cloud Engineer | €55,000 | €88,000 | €130,000 | Very High |
+| AI Engineer | €62,000 | €101,000 | €156,000 | Very High |
+| Machine Learning Engineer | €59,000 | €98,000 | €150,000 | Very High |
+| DevOps Engineer | €55,000 | €85,000 | €127,000 | Very High |
+| Data Analyst | €36,000 | €59,000 | €85,000 | High |
+| Data Scientist | €52,000 | €85,000 | €127,000 | Very High |
+| Mobile Developer | €46,000 | €72,000 | €107,000 | High |
+| UI / UX Designer | €39,000 | €65,000 | €98,000 | High |
+| Product Manager | €55,000 | €91,000 | €137,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/belgium/top-tech-jobs)

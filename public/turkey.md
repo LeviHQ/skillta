@@ -23,6 +23,26 @@ Bridge between Europe and MENA — strong gaming and e-commerce.
 | --- | --- | --- |
 | TRY | UTC+3 | Turkish / English |
 
+## Salaries (TRY)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | ₺18,000 | ₺29,000 | ₺43,000 | Very High |
+| Frontend Developer | ₺16,000 | ₺25,000 | ₺38,000 | Very High |
+| Backend Developer | ₺17,000 | ₺28,000 | ₺42,000 | Very High |
+| Full Stack Developer | ₺17,000 | ₺28,000 | ₺41,000 | Very High |
+| QA Automation Engineer | ₺14,000 | ₺23,000 | ₺35,000 | High |
+| Cybersecurity Engineer | ₺19,000 | ₺31,000 | ₺47,000 | Very High |
+| Cloud Engineer | ₺20,000 | ₺32,000 | ₺48,000 | Very High |
+| AI Engineer | ₺23,000 | ₺37,000 | ₺58,000 | Very High |
+| Machine Learning Engineer | ₺22,000 | ₺36,000 | ₺55,000 | Very High |
+| DevOps Engineer | ₺20,000 | ₺31,000 | ₺47,000 | Very High |
+| Data Analyst | ₺13,000 | ₺22,000 | ₺31,000 | High |
+| Data Scientist | ₺19,000 | ₺31,000 | ₺47,000 | Very High |
+| Mobile Developer | ₺17,000 | ₺26,000 | ₺40,000 | High |
+| UI / UX Designer | ₺14,000 | ₺24,000 | ₺36,000 | High |
+| Product Manager | ₺20,000 | ₺34,000 | ₺50,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/turkey/top-tech-jobs)

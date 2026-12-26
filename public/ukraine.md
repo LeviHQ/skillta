@@ -24,6 +24,26 @@ World-class engineering talent, strong outsourcing and product companies.
 | --- | --- | --- |
 | UAH | UTC+2 | Ukrainian / English |
 
+## Salaries (UAH)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | ₴21,000 | ₴34,000 | ₴50,000 | Very High |
+| Frontend Developer | ₴18,000 | ₴29,000 | ₴45,000 | Very High |
+| Backend Developer | ₴20,000 | ₴32,000 | ₴49,000 | Very High |
+| Full Stack Developer | ₴20,000 | ₴32,000 | ₴48,000 | Very High |
+| QA Automation Engineer | ₴17,000 | ₴27,000 | ₴41,000 | High |
+| Cybersecurity Engineer | ₴22,000 | ₴36,000 | ₴55,000 | Very High |
+| Cloud Engineer | ₴24,000 | ₴38,000 | ₴56,000 | Very High |
+| AI Engineer | ₴27,000 | ₴43,000 | ₴67,000 | Very High |
+| Machine Learning Engineer | ₴25,000 | ₴42,000 | ₴64,000 | Very High |
+| DevOps Engineer | ₴24,000 | ₴36,000 | ₴55,000 | Very High |
+| Data Analyst | ₴15,000 | ₴25,000 | ₴36,000 | High |
+| Data Scientist | ₴22,000 | ₴36,000 | ₴55,000 | Very High |
+| Mobile Developer | ₴20,000 | ₴31,000 | ₴46,000 | High |
+| UI / UX Designer | ₴17,000 | ₴28,000 | ₴42,000 | High |
+| Product Manager | ₴24,000 | ₴39,000 | ₴59,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/ukraine/top-tech-jobs)

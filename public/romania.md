@@ -22,6 +22,26 @@ Home of UiPath and one of Europe's fastest-growing dev hubs.
 | --- | --- | --- |
 | RON | UTC+2 | Romanian / English |
 
+## Salaries (RON)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | lei24,000 | lei38,000 | lei58,000 | Very High |
+| Frontend Developer | lei21,000 | lei34,000 | lei51,000 | Very High |
+| Backend Developer | lei22,000 | lei37,000 | lei56,000 | Very High |
+| Full Stack Developer | lei22,000 | lei37,000 | lei54,000 | Very High |
+| QA Automation Engineer | lei19,000 | lei30,000 | lei46,000 | High |
+| Cybersecurity Engineer | lei26,000 | lei42,000 | lei62,000 | Very High |
+| Cloud Engineer | lei27,000 | lei43,000 | lei64,000 | Very High |
+| AI Engineer | lei30,000 | lei50,000 | lei77,000 | Very High |
+| Machine Learning Engineer | lei29,000 | lei48,000 | lei74,000 | Very High |
+| DevOps Engineer | lei27,000 | lei42,000 | lei62,000 | Very High |
+| Data Analyst | lei18,000 | lei29,000 | lei42,000 | High |
+| Data Scientist | lei26,000 | lei42,000 | lei62,000 | Very High |
+| Mobile Developer | lei22,000 | lei35,000 | lei53,000 | High |
+| UI / UX Designer | lei19,000 | lei32,000 | lei48,000 | High |
+| Product Manager | lei27,000 | lei45,000 | lei67,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/romania/top-tech-jobs)

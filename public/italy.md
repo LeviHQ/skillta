@@ -23,6 +23,26 @@ Emerging tech hubs in Milan and Rome with strong enterprise demand.
 | --- | --- | --- |
 | EUR | UTC+1 | Italian / English |
 
+## Salaries (EUR)
+
+| Role | Junior | Mid | Senior | Demand |
+| --- | --- | --- | --- | --- |
+| Software Engineer | €32,000 | €50,000 | €76,000 | Very High |
+| Frontend Developer | €27,000 | €44,000 | €67,000 | Very High |
+| Backend Developer | €29,000 | €48,000 | €74,000 | Very High |
+| Full Stack Developer | €29,000 | €48,000 | €71,000 | Very High |
+| QA Automation Engineer | €25,000 | €40,000 | €61,000 | High |
+| Cybersecurity Engineer | €34,000 | €55,000 | €82,000 | Very High |
+| Cloud Engineer | €36,000 | €57,000 | €84,000 | Very High |
+| AI Engineer | €40,000 | €65,000 | €101,000 | Very High |
+| Machine Learning Engineer | €38,000 | €63,000 | €97,000 | Very High |
+| DevOps Engineer | €36,000 | €55,000 | €82,000 | Very High |
+| Data Analyst | €23,000 | €38,000 | €55,000 | High |
+| Data Scientist | €34,000 | €55,000 | €82,000 | Very High |
+| Mobile Developer | €29,000 | €46,000 | €69,000 | High |
+| UI / UX Designer | €25,000 | €42,000 | €63,000 | High |
+| Product Manager | €36,000 | €59,000 | €88,000 | Very High |
+
 ## Sections
 
 - [Top Tech Jobs](https://www.skillta.tech/italy/top-tech-jobs)

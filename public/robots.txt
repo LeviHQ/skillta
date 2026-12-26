@@ -12,7 +12,6 @@ User-agent: GPTBot
 User-agent: ClaudeBot
 User-agent: Google-Extended
 User-agent: Applebot-Extended
-User-agent: Googlebot
 User-agent: Bingbot
 User-agent: Twitterbot
 User-agent: facebookexternalhit
@@ -60,5 +59,47 @@ Disallow: /oauth/
 Disallow: /callback
 Disallow: /callback/
 Disallow: /webhooks/
+
+# Google reads the HTML pages; the Markdown copies are for AI readers only.
+User-agent: Googlebot
+Allow: /
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /results
+Disallow: /results/
+Disallow: /admin
+Disallow: /admin/
+Disallow: /staff
+Disallow: /staff/
+Disallow: /internal
+Disallow: /internal/
+Disallow: /ops
+Disallow: /ops/
+Disallow: /console
+Disallow: /console/
+Disallow: /manage
+Disallow: /manage/
+Disallow: /account
+Disallow: /account/
+Disallow: /billing
+Disallow: /billing/
+Disallow: /login
+Disallow: /login/
+Disallow: /signup
+Disallow: /signup/
+Disallow: /logout
+Disallow: /logout/
+Disallow: /reset-password
+Disallow: /reset-password/
+Disallow: /verify
+Disallow: /verify/
+Disallow: /auth
+Disallow: /auth/
+Disallow: /oauth
+Disallow: /oauth/
+Disallow: /callback
+Disallow: /callback/
+Disallow: /webhooks/
+Disallow: /*.md$
 
 Sitemap: https://www.skillta.tech/sitemap.xml
