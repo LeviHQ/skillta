@@ -222,6 +222,9 @@ ${["/", "/quiz", "/roadmaps", "/compare", "/blog", "/research", "/faq", "/salary
     <a href="https://builtbyindies.com/products/skillta?utm_source=badge&amp;utm_medium=embed&amp;utm_campaign=live" target="_blank" rel="noopener noreferrer">
       <img src="https://builtbyindies.com/badge/8656e4e7-210b-4719-a885-d139f5572ce8.svg?count=0" alt="BuiltByIndies" width="201" height="60" loading="lazy" />
     </a>
+    <a href="https://www.saashub.com/skillta-tech?utm_source=badge&amp;utm_campaign=badge&amp;utm_content=skillta-tech&amp;badge_variant=color&amp;badge_kind=approved" target="_blank" rel="noopener noreferrer">
+      <img src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1" alt="SkillTa.tech badge" width="150" height="50" loading="lazy" />
+    </a>
   </p>
 </section>`;
 

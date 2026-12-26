@@ -608,6 +608,22 @@ export default function Footer() {
                 loading="lazy"
               />
             </a>
+            {/* SaaSHub */}
+            <a
+              href="https://www.saashub.com/skillta-tech?utm_source=badge&utm_campaign=badge&utm_content=skillta-tech&badge_variant=color&badge_kind=approved"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center transition-opacity hover:opacity-100 opacity-90"
+            >
+              <img
+                src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1"
+                alt="SkillTa.tech badge"
+                width="150"
+                height="50"
+                className="h-10 sm:h-11 w-auto object-contain"
+                loading="lazy"
+              />
+            </a>
           </div>
         </div>
 

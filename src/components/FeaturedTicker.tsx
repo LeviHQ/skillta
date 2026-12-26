@@ -194,6 +194,14 @@ const BADGES: DirectoryBadge[] = [
     width: 201,
     height: 60,
   },
+  {
+    name: "SaaSHub",
+    href: "https://www.saashub.com/skillta-tech?utm_source=badge&utm_campaign=badge&utm_content=skillta-tech&badge_variant=color&badge_kind=approved",
+    imgSrc: "https://cdn-b.saashub.com/img/badges/approved-color.png?v=1",
+    alt: "SkillTa.tech badge",
+    width: 150,
+    height: 50,
+  },
 ];
 
 export function FeaturedTicker() {
